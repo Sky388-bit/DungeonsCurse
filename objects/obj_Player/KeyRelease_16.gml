@@ -1,0 +1,3 @@
+if sprinting{
+	sprinting = false	
+}
