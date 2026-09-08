@@ -4,3 +4,7 @@ x_precise = x;
 y_precise = y;
 
 sprinting = false
+
+var lay = layer_get_id("walls")
+
+tilemap = layer_tilemap_get_id(lay)

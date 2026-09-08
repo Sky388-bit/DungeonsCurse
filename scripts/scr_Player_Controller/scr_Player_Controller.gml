@@ -41,11 +41,14 @@ function scr_Player_Controller(move_spd){
 	}
 	
 	//Collision Block (not yet implemented)
+	
+	
     // move using precise coords
     x_precise += x_spd;
     y_precise += y_spd;
 
     // snap logical position to pixel grid
+
     x = floor(x_precise);
     y = floor(y_precise);
 	#endregion
