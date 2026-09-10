@@ -1,0 +1,82 @@
+function InventorySearch(rootObject, itemType){
+	for(var i = 0; i < INVENTORY_SLOTS; i+=1){
+		var _slot = rootObject.inventory[i]
+		if(_slot != -1 and _slot.itemId == itemType){
+			return i	
+		}
+	}
+	return -1
+}
+
+function InventoryFindEmpty(rootObject){
+	for(var i = 0; i < INVENTORY_SLOTS; i+=1){
+		if(rootObject.inventory[i] == -1) return i
+	}
+	return -1
+}
+
+function InventoryRemove(rootObject, itemType, amount = 1){
+	var _slot = InventorySearch(rootObject, itemType)
+	if(_slot != -1){
+		with (rootObject){
+			inventory[_slot].amount -= amount
+			if(inventory[_slot].amount <= 0) inventory[_slot] = -1
+		}
+		return true
+	}
+	else{
+		return false
+	}
+}
+
+function InventoryAdd(rootObject, itemType, amount = 1){
+	var _def = global.itemDefs[? itemType]
+	if(_def == undefined) return false
+
+	var _slot = InventorySearch(rootObject, itemType)
+	if(_slot != -1 and rootObject.inventory[_slot].amount < _def.maxStack){
+		with (rootObject) inventory[_slot].amount = min(inventory[_slot].amount + amount, _def.maxStack)
+		return true
+	}
+
+	_slot = InventoryFindEmpty(rootObject)
+	if(_slot != -1){
+		with (rootObject) inventory[_slot] = { itemId: itemType, amount: amount }
+		return true
+	}
+	else{
+		return false
+	}
+}
+
+function InventorySwap(objectFrom, slotFrom, objectTo, slotTo){
+	var _itemFrom = objectFrom.inventory[slotFrom]
+	objectFrom.inventory[slotFrom] = objectTo.inventory[slotTo]
+	objectTo.inventory[slotTo] = _itemFrom
+}
+
+function InventoryDrop(rootObject, slot){
+    var _slotData = rootObject.inventory[slot]
+    if (_slotData == -1) return false
+
+    var _inst = instance_create_layer(rootObject.x, rootObject.y, "Instances", obj_ItemPickup)
+    _inst.itemId = _slotData.itemId
+    _inst.amount = _slotData.amount
+
+    with (rootObject) inventory[slot] = -1
+    return true
+}
+
+function InventoryConsume(rootObject, slot){
+    var _slotData = rootObject.inventory[slot]
+    if (_slotData == -1) return false
+
+    var _def = global.itemDefs[? _slotData.itemId]
+    if (!_def.consumable) return false
+	
+    _slotData.amount -= 1
+    if (_slotData.amount <= 0) {
+        with (rootObject) inventory[slot] = -1
+    }
+    return true
+}
