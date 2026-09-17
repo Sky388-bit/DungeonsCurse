@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Dungeon",
-    "path":"folders/Sprites/Tilemap_Sprites/Dungeon.yy",
+    "name":"Floor",
+    "path":"folders/Sprites/Tilemap_Sprites/Dungeon/Floor.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
