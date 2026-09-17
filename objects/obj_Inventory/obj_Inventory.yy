@@ -10,8 +10,8 @@
   "name":"obj_Inventory",
   "overriddenProperties":[],
   "parent":{
-    "name":"Player",
-    "path":"folders/Objects/Player.yy",
+    "name":"Inventory",
+    "path":"folders/Objects/Game Objects/Inventory.yy",
   },
   "parentObjectId":null,
   "persistent":false,

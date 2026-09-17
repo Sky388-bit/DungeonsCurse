@@ -59,9 +59,19 @@ function InventoryDrop(rootObject, slot){
     var _slotData = rootObject.inventory[slot]
     if (_slotData == -1) return false
 
-    var _inst = instance_create_layer(rootObject.x, rootObject.y, "Instances", obj_ItemPickup)
-    _inst.itemId = _slotData.itemId
-    _inst.amount = _slotData.amount
+    var _def = global.itemDefs[? _slotData.itemId]
+    if (_def == undefined) {
+        show_debug_message("InventoryDrop: no item def for itemId " + string(_slotData.itemId))
+        return false
+    }
+
+    var objId = _def.objectName
+    if (objId != noone){
+        var _inst = instance_create_layer(obj_Player.x, obj_Player.y, "Instances", objId)
+        _inst.itemId = _slotData.itemId
+        _inst.amount = _slotData.amount
+		show_debug_message("item dropped")
+    }
 
     with (rootObject) inventory[slot] = -1
     return true

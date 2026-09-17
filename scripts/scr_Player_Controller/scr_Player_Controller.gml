@@ -40,12 +40,34 @@ function scr_Player_Controller(move_spd){
 		sprite_index = spr_Idle_South_Player
 	}
 	
-	//Collision Block (not yet implemented)
+	//Tilemap Collision Block
+	#region
+	var _hw = bbox_half_w; // e.g. sprite width/2, set in Create
+	var _hh = bbox_half_h;
 	
+	// --- X axis ---
+	var _new_x = x_precise + x_spd;
+	if (tile_solid(collision_tilemap, _new_x, y_precise, _hw, _hh)) {
+		if (x_spd > 0) {
+			_new_x = (floor((_new_x + _hw) / 32) * 32) - _hw - 1;
+		} else if (x_spd < 0) {
+			_new_x = (floor((_new_x - _hw) / 32) + 1) * 32 + _hw;
+		}
+		x_spd = 0;
+	}
+	x_precise = _new_x;
 	
-    // move using precise coords
-    x_precise += x_spd;
-    y_precise += y_spd;
+	// --- Y axis ---
+	var _new_y = y_precise + y_spd;
+	if (tile_solid(collision_tilemap, x_precise, _new_y, _hw, _hh)) {
+		if (y_spd > 0) {
+			_new_y = (floor((_new_y + _hh) / 32) * 32) - _hh - 1;
+		} else if (y_spd < 0) {
+			_new_y = (floor((_new_y - _hh) / 32) + 1) * 32 + _hh;
+		}
+		y_spd = 0;
+	}
+	y_precise = _new_y;
 
     // snap logical position to pixel grid
 

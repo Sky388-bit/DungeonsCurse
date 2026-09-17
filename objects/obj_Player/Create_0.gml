@@ -5,6 +5,9 @@ y_precise = y;
 
 sprinting = false
 
-var lay = layer_get_id("walls")
+var lay = layer_get_id("Walls")
 
-tilemap = layer_tilemap_get_id(lay)
+collision_tilemap = layer_tilemap_get_id(lay)
+
+bbox_half_h = ((bbox_bottom - bbox_top) /2)
+bbox_half_w = ((bbox_right - bbox_left) /2)

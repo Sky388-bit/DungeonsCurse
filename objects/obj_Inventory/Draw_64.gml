@@ -19,16 +19,28 @@ if(displayed){
 		var _slot = inventory[i];
 		if(_slot != -1){
 			var _def = global.itemDefs[? _slot.itemId];
-            var alpha = 1.0;
-            if ((obj_Mouse.inventoryDrag == id) and (obj_Mouse.slotDrag == i)) alpha = 0.5;
+			var alpha = 1.0;
+			if ((obj_Mouse.inventoryDrag == id) and (obj_Mouse.slotDrag == i)) alpha = 0.5;
 
-            draw_set_alpha(alpha);
-            draw_sprite(_def.sprite, 0, xx, yy);
-            draw_set_alpha(1.0);
+			draw_set_alpha(alpha);
+			draw_sprite(_def.sprite, 0, xx, yy);
+			draw_set_alpha(1.0);
 
-            if (_slot.amount > 1) {
-                draw_text(xx+20, yy+20, string(_slot.amount));
-            }
+			if (_slot.amount > 1) {
+				draw_set_halign(fa_right);
+				draw_set_valign(fa_top);
+
+				// outline for readability over the sprite
+				draw_set_color(c_black);
+				draw_text(xx + 17, yy - 17, string(_slot.amount));
+				draw_set_color(c_white);
+				draw_text(xx + 18, yy - 18, string(_slot.amount));
+
+				// reset so nothing else in this Draw event inherits these settings
+				draw_set_halign(fa_left);
+				draw_set_valign(fa_top);
+				draw_set_color(c_white);
+			}
 		}
 	}
 }
