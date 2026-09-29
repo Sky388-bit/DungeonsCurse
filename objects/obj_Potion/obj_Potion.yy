@@ -13,7 +13,10 @@
     "name":"Consumables",
     "path":"folders/Objects/Items/Consumables.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_Consumable",
+    "path":"objects/obj_Consumable/obj_Consumable.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

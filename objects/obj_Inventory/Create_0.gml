@@ -4,3 +4,5 @@ inventory = array_create(INVENTORY_SLOTS, -1)
 randomize()
 
 displayed = false
+
+global.InventoryOpen = false

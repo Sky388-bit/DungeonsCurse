@@ -48,7 +48,7 @@ function scr_Player_Controller(move_spd){
 		
 	}
 	
-	if _key_attack_ranged and canHit{
+	if _key_attack_ranged and canHit and global.InventoryOpen == false{
 		x_spd = 0
 		y_spd = 0
 		canHit = false
