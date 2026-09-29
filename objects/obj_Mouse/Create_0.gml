@@ -46,25 +46,29 @@ mouseOver = function(){
 
 stateFree = function(){
 	mouseOver()
-	if(mouse_check_button(mb_left)) and (slotHover != -1) and (inventoryHover.inventory[slotHover] != -1)
-	{
-		state = stateDrag;
-		itemDrag =  inventoryHover.inventory[slotHover]
-		inventoryDrag = inventoryHover
-		slotDrag = slotHover
+	if global.InventoryOpen == true{
+		if(mouse_check_button(mb_left)) and (slotHover != -1) and (inventoryHover.inventory[slotHover] != -1)
+		{
+			state = stateDrag;
+			itemDrag =  inventoryHover.inventory[slotHover]
+			inventoryDrag = inventoryHover
+			slotDrag = slotHover
+		}
 	}
 }
 
 
 stateDrag = function(){
 	mouseOver()
-	if(!mouse_check_button(mb_left)){
-		if(slotHover != -1) InventorySwap(inventoryDrag, slotDrag, inventoryHover, slotHover)
+	if global.InventoryOpen == true{
+		if(!mouse_check_button(mb_left)){
+			if(slotHover != -1) InventorySwap(inventoryDrag, slotDrag, inventoryHover, slotHover)
 		
-		state = stateFree
-		itemDrag = -1
-		inventoryDrag = -1
-		slotDrag = -1
+			state = stateFree
+			itemDrag = -1
+			inventoryDrag = -1
+			slotDrag = -1
+		}
 	}
 }
 

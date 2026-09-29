@@ -18,7 +18,7 @@ function scr_Player_Controller(move_spd){
 	var _move_y = _key_down - _key_up
 	#endregion
 	
-	if _key_attack_melee and canHit{
+	if _key_attack_melee and canHit and global.InventoryOpen == false{
 		x_spd = 0
 		y_spd = 0
 		canHit = false

@@ -50,43 +50,49 @@ function InventoryAdd(rootObject, itemType, amount = 1){
 }
 
 function InventorySwap(objectFrom, slotFrom, objectTo, slotTo){
-	var _itemFrom = objectFrom.inventory[slotFrom]
-	objectFrom.inventory[slotFrom] = objectTo.inventory[slotTo]
-	objectTo.inventory[slotTo] = _itemFrom
+	if global.InventoryOpen == true{
+		var _itemFrom = objectFrom.inventory[slotFrom]
+		objectFrom.inventory[slotFrom] = objectTo.inventory[slotTo]
+		objectTo.inventory[slotTo] = _itemFrom
+	}
 }
 
 function InventoryDrop(rootObject, slot){
-    var _slotData = rootObject.inventory[slot]
-    if (_slotData == -1) return false
+	if global.InventoryOpen == true{
+	    var _slotData = rootObject.inventory[slot]
+	    if (_slotData == -1) return false
 
-    var _def = global.itemDefs[? _slotData.itemId]
-    if (_def == undefined) {
-        show_debug_message("InventoryDrop: no item def for itemId " + string(_slotData.itemId))
-        return false
-    }
+	    var _def = global.itemDefs[? _slotData.itemId]
+	    if (_def == undefined) {
+	        show_debug_message("InventoryDrop: no item def for itemId " + string(_slotData.itemId))
+	        return false
+	    }
 
-    var objId = _def.objectName
-    if (objId != noone){
-        var _inst = instance_create_layer(obj_Player.x, obj_Player.y, "Instances", objId)
-        _inst.itemId = _slotData.itemId
-        _inst.amount = _slotData.amount
-		show_debug_message("item dropped")
-    }
+	    var objId = _def.objectName
+	    if (objId != noone){
+	        var _inst = instance_create_layer(obj_Player.x, obj_Player.y, "Instances", objId)
+	        _inst.itemId = _slotData.itemId
+	        _inst.amount = _slotData.amount
+			show_debug_message("item dropped")
+	    }
 
-    with (rootObject) inventory[slot] = -1
-    return true
+	    with (rootObject) inventory[slot] = -1
+	    return true
+	}
 }
 
 function InventoryConsume(rootObject, slot){
-    var _slotData = rootObject.inventory[slot]
-    if (_slotData == -1) return false
+	if global.InventoryOpen == true{
+	    var _slotData = rootObject.inventory[slot]
+	    if (_slotData == -1) return false
 
-    var _def = global.itemDefs[? _slotData.itemId]
-    if (!_def.consumable) return false
+	    var _def = global.itemDefs[? _slotData.itemId]
+	    if (!_def.consumable) return false
 	
-    _slotData.amount -= 1
-    if (_slotData.amount <= 0) {
-        with (rootObject) inventory[slot] = -1
-    }
-    return true
+	    _slotData.amount -= 1
+	    if (_slotData.amount <= 0) {
+	        with (rootObject) inventory[slot] = -1
+	    }
+	    return true
+	}
 }

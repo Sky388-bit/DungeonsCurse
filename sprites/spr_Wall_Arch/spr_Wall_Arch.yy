@@ -7,7 +7,7 @@
   "bbox_right":31,
   "bbox_top":0,
   "collisionKind":0,
-  "collisionTolerance":0,
+  "collisionTolerance":248,
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
