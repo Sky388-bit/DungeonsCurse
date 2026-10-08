@@ -1,1 +1,5 @@
-//draw_healthbar();
+draw_set_font(Font2)
+draw_text(cam_width/48, 15,"Health: " + string(global.PlayerHealth))
+draw_text(cam_width/48, 30,"Mana: " + string(global.PlayerMana))
+draw_text(cam_width/48, 45,"Hunger: " + string(global.PlayerHunger))
+draw_text(cam_width/48, 60,"Stamina: " + string(global.PlayerStamina))
