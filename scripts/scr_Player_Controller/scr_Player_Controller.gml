@@ -49,7 +49,8 @@ function scr_Player_Controller(move_spd){
 		
 	}
 	
-	if _key_attack_ranged and canHit and global.InventoryOpen == false{
+	if _key_attack_ranged and canHit and global.InventoryOpen == false and global.PlayerMana >= 5{
+		global.PlayerMana = clamp(global.PlayerMana - 5, 0, 100)
 		x_spd = 0
 		y_spd = 0
 		canHit = false
@@ -65,8 +66,9 @@ function scr_Player_Controller(move_spd){
 	}
 	if(!playerAttacking){
 		if(_move_x != 0 or _move_y != 0){
-			if sprinting {
+			if sprinting and global.PlayerStamina > 0{
 				move_spd *= 1.5	
+				alarm[1] = game_get_speed(gamespeed_fps) * 0.1
 			}
 			move_dir = point_direction(0,0,_move_x, _move_y)
 		

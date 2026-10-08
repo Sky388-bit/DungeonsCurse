@@ -1,3 +1,4 @@
 if sprinting{
-	sprinting = false	
+	sprinting = false
+	global.PlayerSprinting = false
 }

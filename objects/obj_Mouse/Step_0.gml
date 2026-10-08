@@ -1,5 +1,7 @@
 state()
-
+if !global.InventoryOpen{
+	contextMenuOpen = false
+}
 if (mouse_check_button_pressed(mb_right) and global.InventoryOpen) {
     if (inventoryHover != -1 and slotHover != -1) {
         var _slot = inventoryHover.inventory[slotHover]

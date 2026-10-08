@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_Item_Apple",
   "bboxMode":0,
-  "bbox_bottom":14,
-  "bbox_left":1,
-  "bbox_right":14,
+  "bbox_bottom":15,
+  "bbox_left":2,
+  "bbox_right":13,
   "bbox_top":1,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"87243848-f31e-4c3f-8769-601938cd6276","name":"87243848-f31e-4c3f-8769-601938cd6276","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c2a4bf50-af40-437b-bc2b-86a4c32885ea","name":"c2a4bf50-af40-437b-bc2b-86a4c32885ea","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":16,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"e4ab89d2-c786-46ca-bfa1-806c76731d1d","blendMode":0,"displayName":"default","isLocked":false,"name":"e4ab89d2-c786-46ca-bfa1-806c76731d1d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"d0e9cb15-e1da-4ae9-854c-c0cbc7b8005a","blendMode":0,"displayName":"default","isLocked":false,"name":"d0e9cb15-e1da-4ae9-854c-c0cbc7b8005a","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_Item_Apple",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"87243848-f31e-4c3f-8769-601938cd6276","path":"sprites/spr_Item_Apple/spr_Item_Apple.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"3a4fb961-2ab1-48c6-b48c-4ca9905e82c1","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c2a4bf50-af40-437b-bc2b-86a4c32885ea","path":"sprites/spr_Item_Apple/spr_Item_Apple.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ac0a3408-0bc9-4f62-b3cf-bc89a3e9bd4c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

@@ -34,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_Item_Apple",
-    "path":"sprites/spr_Item_Apple/spr_Item_Apple.yy",
+    "name":"spr_Item_Mushroom",
+    "path":"sprites/spr_Item_Mushroom/spr_Item_Mushroom.yy",
   },
   "spriteMaskId":null,
   "visible":true,
