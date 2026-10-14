@@ -7,12 +7,13 @@ displayed = false
 
 global.InventoryOpen = false
 
-anim_state = 0;              // 0 = closed, 1 = opening, 2 = open
-anim_timer = 0;              // counts frames while opening
-anim_length = 8;             // number of frames in opening sprite
-anim_fps = 8;               // playback speed (frames per second)
-spr_opening = spr_spellbook_opening;    // sprite with opening animation
-spr_opened  = spr_spellbook;  // sprite to show when open (static)
+closing_anim_length = 7
+current_close_anim_frame = 0
+current_open_anim_frame = 0
+open_anim_length = 7;             
+
+closing = false
+opening = false
 
 function OpenInventory() {
     if (!displayed) {

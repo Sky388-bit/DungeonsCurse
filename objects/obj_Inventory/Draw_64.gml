@@ -1,7 +1,13 @@
-if (displayed) {
-    var gui_x = display_get_gui_width() / 2;
-    var gui_y = display_get_gui_height() / 2;
+var gui_x = display_get_gui_width() / 2;
+var gui_y = display_get_gui_height() / 2;
 
+if closing{
+	draw_sprite(spr_spellbook_closing, current_close_anim_frame, gui_x, gui_y - 40)
+}
+if opening{
+	draw_sprite(spr_spellbook_opening, current_open_anim_frame, gui_x, gui_y - 40)
+}
+else if displayed{
     // book sprite dimensions
     var book_w = sprite_get_width(spr_spellbook);
     var book_h = sprite_get_height(spr_spellbook);

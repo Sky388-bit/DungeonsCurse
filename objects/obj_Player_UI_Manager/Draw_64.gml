@@ -1,6 +1,6 @@
 draw_set_font(Font2)
 
-//draw_text(cam_width/48, 15,"Player Attacking: " + string(obj_Player.playerAttacking))
+draw_text(cam_width/48, 15,"displayed: " + string(obj_Inventory.displayed))
 
 //draw_text(cam_width/48, 30,"Player hittable: " + string(global.can_hit_player))
 /*
