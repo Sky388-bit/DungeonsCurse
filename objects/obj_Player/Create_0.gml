@@ -5,6 +5,14 @@ y_precise = y;
 
 sprinting = false
 
+//Dash Variables
+dash_speed = 3
+is_dashing = false
+dash_duration = 14
+dash_timer = 0
+dash_cooldown = 30
+dash_cooldown_timer = 0
+
 bbox_half_h = ((bbox_bottom - bbox_top) /2)
 bbox_half_w = ((bbox_right - bbox_left) /2)
 
@@ -12,3 +20,7 @@ canHit = true
 playerAttacking = false
 
 next_sprite = spr_Idle_South_Player
+
+global.can_hit_player = true
+global.player_hit = 60
+global.player_hit_cooldown = 0

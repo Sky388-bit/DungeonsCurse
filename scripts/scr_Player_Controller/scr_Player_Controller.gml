@@ -1,7 +1,4 @@
-function scr_Player_Controller(move_spd){
-	//Movement (Animations Inside)
-	#region
-	
+function scr_Player_Controller(move_spd){	
 	//Variable Declaration
 	#region
 	var _key_right = keyboard_check(ord("D"))
@@ -16,12 +13,17 @@ function scr_Player_Controller(move_spd){
 	var my = camera_get_view_y(view_camera[0]) + (window_mouse_get_y() / _scale)
 	var _move_x = _key_right - _key_left
 	var _move_y = _key_down - _key_up
+	
+	
 	#endregion
 	
+	//Melee Attack
 	if _key_attack_melee and canHit and global.InventoryOpen == false and global.PlayerMana >= 10{
 		global.PlayerMana -= 10
 		x_spd = 0
 		y_spd = 0
+		dash_x = 0
+		dash_y = 0
 		canHit = false
 		playerAttacking = true
 
@@ -49,10 +51,13 @@ function scr_Player_Controller(move_spd){
 		
 	}
 	
+	//Ranged Attack
 	if _key_attack_ranged and canHit and global.InventoryOpen == false and global.PlayerMana >= 5{
 		global.PlayerMana = clamp(global.PlayerMana - 5, 0, 100)
 		x_spd = 0
 		y_spd = 0
+		dash_x = 0
+		dash_y = 0
 		canHit = false
 		playerAttacking = true
 		
@@ -64,12 +69,48 @@ function scr_Player_Controller(move_spd){
 		alarm[0] = 20
 		
 	}
-	if(!playerAttacking){
+	
+	//Dash
+	#region
+	if keyboard_check(vk_space) and (_move_x != 0 or _move_y != 0) and dash_cooldown_timer <=0{
+		is_dashing = true
+		dash_timer = dash_duration
+		dash_cooldown_timer = dash_cooldown
+		playerAttacking = false
+		canHit = false
+		var len = point_distance(0, 0, _move_x, _move_y)
+		
+		dash_x = (_move_x / len) * dash_speed
+		dash_y = (_move_y / len) * dash_speed
+	}
+	
+	if (is_dashing) {
+		x_spd = dash_x;
+		y_spd = dash_y;
+
+		dash_timer -= 1;
+		if (dash_timer <= 0) {
+			is_dashing = false;
+			canHit = true
+		}
+	}
+	else {
+		dash_cooldown_timer = max(dash_cooldown_timer - 1, 0);
+	}
+	#endregion
+	
+	//Movement
+	#region
+	if(!playerAttacking and !is_dashing){
 		if(_move_x != 0 or _move_y != 0){
+			
+			//Sprint
 			if sprinting and global.PlayerStamina > 0{
+				global.PlayerSprinting = true
 				move_spd *= 1.5	
-				alarm[1] = game_get_speed(gamespeed_fps) * 0.1
+				global.PlayerStamina = max(global.PlayerStamina - 0.2, 0)	
 			}
+				
 			move_dir = point_direction(0,0,_move_x, _move_y)
 		
 			var len = point_distance(0, 0, _move_x, _move_y)
@@ -101,6 +142,7 @@ function scr_Player_Controller(move_spd){
 			sprite_index = next_sprite
 		}
 	}
+	#endregion
 	
 	// snap logical position to pixel grid
 	x_precise += x_spd
@@ -108,7 +150,10 @@ function scr_Player_Controller(move_spd){
 
 	var _new_x = floor(x_precise)
 	var _new_y = floor(y_precise)
-
+	
+	
+	//Collision
+	#region
 	// Horizontal collision
 	if (place_meeting(_new_x, y, obj_Wall)) {
 		// snap up against the wall instead of just canceling
@@ -131,7 +176,6 @@ function scr_Player_Controller(move_spd){
 	else {
 		y = _new_y
 	}
-
 	#endregion
 	
 

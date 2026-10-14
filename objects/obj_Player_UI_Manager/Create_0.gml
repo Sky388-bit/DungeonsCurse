@@ -1,8 +1,11 @@
 global.PlayerStamina = 100
-global.PlayerMana = 50
-global.PlayerHealth = 50
-global.PlayerHunger = 50
+global.PlayerMana = 100
+global.PlayerHealth = 100
+global.PlayerHunger = 100
 global.PlayerSprinting = false
+
+
+food_sprite = 0
 cam_width = 480
 cam_height = 270
 
