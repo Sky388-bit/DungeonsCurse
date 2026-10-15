@@ -72,12 +72,10 @@ function scr_Player_Controller(move_spd){
 	
 	//Dash
 	#region
-	if keyboard_check(vk_space) and (_move_x != 0 or _move_y != 0) and dash_cooldown_timer <=0{
+	if keyboard_check(vk_space) and (_move_x != 0 or _move_y != 0) and dash_cooldown_timer <=0 and not playerAttacking{
 		is_dashing = true
 		dash_timer = dash_duration
 		dash_cooldown_timer = dash_cooldown
-		playerAttacking = false
-		canHit = false
 		var len = point_distance(0, 0, _move_x, _move_y)
 		
 		dash_x = (_move_x / len) * dash_speed

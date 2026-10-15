@@ -6,3 +6,5 @@ global.gold_key_picked_up = false
 scr_Inventory_Database()
 
 game_set_speed(60, gamespeed_fps);
+
+randomise()

@@ -1,3 +1,13 @@
 x_precise = x
 y_precise = y
 
+state = "idle"
+is_hurt = false
+is_dying = false
+
+my_path = path_add()
+path_step = 1
+has_path = false
+repath_timer = irandom(20)
+
+alarm[0] = game_get_speed(gamespeed_fps) * scan_timer
