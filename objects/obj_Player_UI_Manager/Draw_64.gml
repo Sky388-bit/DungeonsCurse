@@ -1,12 +1,12 @@
 draw_set_font(Font2)
 
-draw_text(cam_width/48, 15,"displayed: " + string(obj_Inventory.displayed))
+//draw_text(cam_width/48, 15,"displayed: " + string(obj_Inventory.displayed))
 
 //draw_text(cam_width/48, 30,"Player hittable: " + string(global.can_hit_player))
-/*
-draw_text(cam_width/48, 45,"Hunger: " + string(global.PlayerHunger))
+
+//draw_text(cam_width/48, 45,"Hunger: " + string(global.PlayerHunger))
 draw_text(cam_width/48, 60,"Stamina: " + string(global.PlayerStamina))
-*/
+
 //Health and Mana
 #region
 health_ratio = global.PlayerHealth / 100

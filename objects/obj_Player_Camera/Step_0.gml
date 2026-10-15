@@ -1,5 +1,3 @@
-ds_list_clear(depth_list);
-
 if instance_exists(obj_Player){
 	xTo = obj_Player.x
 	yTo = obj_Player.y

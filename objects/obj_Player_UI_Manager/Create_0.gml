@@ -19,4 +19,5 @@ alarm[1] = game_get_speed(gamespeed_fps) * mana_tick
 
 alarm[2] = game_get_speed(gamespeed_fps) * health_tick
 
-alarm[3] = game_get_speed(gamespeed_fps) * stamina_tick
+stam_regen_cooldown = 60
+stam_regen_cooldown_timer= 0

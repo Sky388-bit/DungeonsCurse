@@ -12,6 +12,4 @@ else{
 }
 
 
-if not global.PlayerSprinting {
-	global.PlayerStamina = clamp(global.PlayerStamina + 0.1, 0, 100)
-}
+

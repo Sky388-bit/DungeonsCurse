@@ -1,4 +1,5 @@
 ds_list_add(obj_Player_Camera.depth_list, id);
+show_debug_message(object_get_name(object_index) + " added, list size = " + string(ds_list_size(obj_Player_Camera.depth_list)))
 
 switch state{
 	case "wander":

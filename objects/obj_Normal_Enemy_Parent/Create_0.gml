@@ -8,6 +8,7 @@ is_dying = false
 my_path = path_add()
 path_step = 1
 has_path = false
+randomise()
 repath_timer = irandom(20)
 
 alarm[0] = game_get_speed(gamespeed_fps) * scan_timer
