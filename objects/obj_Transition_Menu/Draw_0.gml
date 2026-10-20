@@ -1,0 +1,1 @@
+draw_sprite(spr_menu, current_pic, 0, 0)

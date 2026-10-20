@@ -11,5 +11,10 @@ else{
 		food_sprite = 3
 }
 
-
+if global.PlayerSprinting{
+	food_tick = 5
+}
+else{
+	food_tick = 10	
+}
 

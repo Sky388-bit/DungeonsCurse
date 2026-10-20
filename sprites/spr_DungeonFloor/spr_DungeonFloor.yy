@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_DungeonFloor",
   "bboxMode":0,
-  "bbox_bottom":127,
-  "bbox_left":32,
-  "bbox_right":127,
+  "bbox_bottom":191,
+  "bbox_left":48,
+  "bbox_right":159,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"2f98c08e-5c49-48c5-a164-2cca21a156c8","name":"2f98c08e-5c49-48c5-a164-2cca21a156c8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"605fa1ca-4c27-4fab-b358-ac90882bec5f","name":"605fa1ca-4c27-4fab-b358-ac90882bec5f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":480,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"0b1bbd34-f27e-484c-889c-b7c0469e4501","blendMode":0,"displayName":"default","isLocked":false,"name":"0b1bbd34-f27e-484c-889c-b7c0469e4501","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"2b49ec87-aa2c-4372-9dbd-f8ffe4f3a70f","blendMode":0,"displayName":"default","isLocked":false,"name":"2b49ec87-aa2c-4372-9dbd-f8ffe4f3a70f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_DungeonFloor",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2f98c08e-5c49-48c5-a164-2cca21a156c8","path":"sprites/spr_DungeonFloor/spr_DungeonFloor.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"562f40c0-9ace-4477-a08d-83d783de2409","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"605fa1ca-4c27-4fab-b358-ac90882bec5f","path":"sprites/spr_DungeonFloor/spr_DungeonFloor.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"1076b256-b446-4c4f-a33a-dda324ce88ca","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

@@ -18,8 +18,8 @@ function scr_Player_Controller(move_spd){
 	#endregion
 	
 	//Melee Attack
-	if _key_attack_melee and canHit and global.InventoryOpen == false and global.PlayerMana >= 10{
-		global.PlayerMana -= 10
+	if _key_attack_melee and canHit and global.InventoryOpen == false{
+		//global.PlayerMana -= 10
 		x_spd = 0
 		y_spd = 0
 		dash_x = 0
@@ -72,7 +72,9 @@ function scr_Player_Controller(move_spd){
 	
 	//Dash
 	#region
-	if keyboard_check(vk_space) and (_move_x != 0 or _move_y != 0) and dash_cooldown_timer <=0 and not playerAttacking{
+	if keyboard_check(vk_space) and (_move_x != 0 or _move_y != 0) and dash_cooldown_timer <=0 and not playerAttacking
+	and global.PlayerStamina >20{
+		global.PlayerStamina = clamp(global.PlayerStamina - 18, 0 , 100)
 		is_dashing = true
 		dash_timer = dash_duration
 		dash_cooldown_timer = dash_cooldown
