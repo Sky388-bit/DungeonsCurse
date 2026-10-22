@@ -30,8 +30,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Demon",
-    "path":"folders/Sprites/Enemies/Field Boss/Demon.yy",
+    "name":"DemonSlow",
+    "path":"folders/Sprites/Enemies/Field Boss/DemonSlow.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

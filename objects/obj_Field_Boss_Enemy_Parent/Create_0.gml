@@ -1,0 +1,22 @@
+x_precise = x
+y_precise = y
+
+state = "idle"
+is_hurt = false
+is_dying = false
+is_comboing = false
+
+my_path = path_add()
+path_step = 1
+has_path = false
+randomise()
+repath_timer = irandom(20)
+
+
+spawn_point_x = x
+spawn_point_y = y
+fightbox_posx = x + 400
+fightbox_posy = y + 320
+fightbox_negx = x - 400
+fightbox_negy = y - 320
+alarm[0] = game_get_speed(gamespeed_fps) * scan_timer

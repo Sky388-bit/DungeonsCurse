@@ -8,8 +8,4 @@ if openable{
 		}
 		
 	}
-	else{
-		image_index = 0
-		open = false
-	}
 }

@@ -5,7 +5,7 @@ draw_set_font(Font2)
 //draw_text(cam_width/48, 30,"Player hittable: " + string(global.can_hit_player))
 
 //draw_text(cam_width/48, 45,"Hunger: " + string(global.PlayerHunger))
-draw_text(cam_width/48, 60,"Stamina: " + string(global.PlayerStamina))
+//draw_text(cam_width/48, 60,"Stamina: " + string(global.PlayerStamina))
 
 //Health and Mana
 #region
@@ -24,17 +24,17 @@ draw_sprite(spr_Empty_Orb, 0, 45, 241)
 draw_sprite_part(
     spr_Health_Orb,
     0,
-    0, src_y,        // source x,y
-    40, health_fill,      // width, height to draw
-    21, dest_y       // destination x,y
+    0, src_y,        
+    40, health_fill,     
+    21, dest_y       
 );
 
 draw_sprite_part(
     spr_Mana_Orb,
     0,
-    0, src_y_mana,        // source x,y
-    45, mana_fill,      // width, height to draw
-    21, dest_y_mana       // destination x,y
+    0, src_y_mana,        
+    45, mana_fill,      
+    21, dest_y_mana      
 );
 
 draw_sprite(spr_Health_Holder, 0, 29, 241)
