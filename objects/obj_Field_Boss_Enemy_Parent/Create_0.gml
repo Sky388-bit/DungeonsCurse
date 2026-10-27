@@ -12,7 +12,7 @@ has_path = false
 randomise()
 repath_timer = irandom(20)
 
-
+player_in_arena = false
 spawn_point_x = x
 spawn_point_y = y
 fightbox_posx = x + 400

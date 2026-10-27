@@ -1,5 +1,6 @@
 if instance_exists(obj_Player){
 	if state == "attacking" and global.can_hit_player{
+		obj_Player.isHit = true
 		if sprite_index == attack1_anim{
 			global.PlayerHealth = clamp(global.PlayerHealth - attack1_damage, 0, 100)
 		}
@@ -12,8 +13,8 @@ if instance_exists(obj_Player){
 		 
 		global.player_hit_cooldown = global.player_hit
 	}
-	
-	if obj_Player.playerAttacking and state != "hurt" and state != "death" and hit_cooldown_timer <= 0 {
+	/*
+	if obj_Player.playerAttacking and obj_Player.image_index == 2 and state != "hurt" and state != "death" and hit_cooldown_timer <= 0 {
 		hit_cooldown_timer = hit_cooldown
 		health_points -= obj_Player.damage
 		is_attacking = false
@@ -27,4 +28,6 @@ if instance_exists(obj_Player){
 			state = "death"
 		}
 	}
+	*/
+
 }

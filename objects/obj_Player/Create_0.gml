@@ -21,6 +21,9 @@ playerAttacking = false
 
 next_sprite = spr_Idle_South_Player
 
+isHit = false
+hurt_anim = false
+
 global.can_hit_player = true
 global.player_hit = 60
 global.player_hit_cooldown = 0

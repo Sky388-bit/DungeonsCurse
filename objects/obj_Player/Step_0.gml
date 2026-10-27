@@ -4,8 +4,7 @@ scr_Player_Controller(move_spd)
 
 if global.PlayerStamina <= 0 {
 	sprinting = false
-	global.PlayerSprinting = false
-	
+	global.PlayerSprinting = false	
 }
 
 if is_dashing and dash_timer >3 and dash_timer <12{
@@ -21,4 +20,9 @@ else{
 
 if not global.PlayerSprinting{
 	global.PlayerStamina = clamp(global.PlayerStamina + 0.1, 0, 100)
+}
+
+
+if global.PlayerHealth == 0{
+	game_end()	
 }

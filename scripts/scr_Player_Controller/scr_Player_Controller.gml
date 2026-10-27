@@ -1,4 +1,4 @@
-function scr_Player_Controller(move_spd){	
+function scr_Player_Controller(move_spd){
 	//Variable Declaration
 	#region
 	var _key_right = keyboard_check(ord("D"))
@@ -14,11 +14,41 @@ function scr_Player_Controller(move_spd){
 	var _move_x = _key_right - _key_left
 	var _move_y = _key_down - _key_up
 	
-	
 	#endregion
+	if isHit {
+		isHit = false
+		if !hurt_anim {
+			hurt_anim = true
+			playerAttacking = false
+			is_dashing = false
+			canHit = true
+			dash_x = 0
+			dash_y = 0
+			image_index = 0
+			image_speed = 1
+
+			if next_sprite == spr_Idle_East_Player{
+				sprite_index = spr_Player_Hit_East
+			}
+			else if next_sprite == spr_Idle_West_Player{
+				sprite_index = spr_Player_Hit_West
+			}
+			else if next_sprite == spr_Idle_North_Player{
+				sprite_index = spr_Player_Hit_North
+			}
+			else{
+				sprite_index = spr_Player_Hit_South
+			}
+		}
+	}
+	if hurt_anim {
+		x_spd = 0
+		y_spd = 0
+		exit
+	}
 	
 	//Melee Attack
-	if _key_attack_melee and canHit and global.InventoryOpen == false{
+	if _key_attack_melee and canHit and global.InventoryOpen == false and not isHit{
 		//global.PlayerMana -= 10
 		x_spd = 0
 		y_spd = 0
@@ -52,7 +82,7 @@ function scr_Player_Controller(move_spd){
 	}
 	
 	//Ranged Attack
-	if _key_attack_ranged and canHit and global.InventoryOpen == false and global.PlayerMana >= 5{
+	if _key_attack_ranged and canHit and global.InventoryOpen == false and global.PlayerMana >= 5 and not isHit{
 		global.PlayerMana = clamp(global.PlayerMana - 5, 0, 100)
 		x_spd = 0
 		y_spd = 0
@@ -73,7 +103,7 @@ function scr_Player_Controller(move_spd){
 	//Dash
 	#region
 	if keyboard_check(vk_space) and (_move_x != 0 or _move_y != 0) and dash_cooldown_timer <=0 and not playerAttacking
-	and global.PlayerStamina >20{
+	and global.PlayerStamina >20 and not isHit{
 		global.PlayerStamina = clamp(global.PlayerStamina - 18, 0 , 100)
 		is_dashing = true
 		dash_timer = dash_duration
@@ -105,7 +135,7 @@ function scr_Player_Controller(move_spd){
 		if(_move_x != 0 or _move_y != 0){
 			
 			//Sprint
-			if sprinting and global.PlayerStamina > 0{
+			if sprinting and global.PlayerStamina > 0.1{
 				global.PlayerSprinting = true
 				move_spd *= 1.5	
 				global.PlayerStamina = max(global.PlayerStamina - 0.2, 0)	

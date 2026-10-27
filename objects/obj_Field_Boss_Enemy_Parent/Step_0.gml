@@ -1,5 +1,12 @@
 ds_list_add(obj_Player_Camera.depth_list, id);
-
+if instance_exists(obj_Player){
+	if obj_Player.x < fightbox_posx and obj_Player.x > fightbox_negx and obj_Player.y < fightbox_posy and obj_Player.y > fightbox_negy{
+		player_in_arena = true
+	}
+	else{
+		player_in_arena = false	
+	}
+}
 
 switch state{
 	case "wander":
@@ -19,9 +26,19 @@ switch state{
 			if will_combo == 1{
 				is_comboing = true
 				sprite_index = attack1_anim
+				mask_index = attack1_hitbox
 			}
 			else{
 				attack_choice = choose(attack1_anim, attack2_anim,attack3_anim)
+				if sprite_index == attack1_anim{
+					mask_index = attack1_hitbox
+				}
+				else if sprite_index == attack2_anim{
+					mask_index = attack2_hitbox
+				}
+				else{
+					mask_index = attack3_hitbox	
+				}
 			}
 			
 		}
