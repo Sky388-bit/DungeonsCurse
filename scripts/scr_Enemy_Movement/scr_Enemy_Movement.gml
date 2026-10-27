@@ -10,12 +10,10 @@ function scr_Enemy_Movement(move_to_x, move_to_y){
 		y_spd = (_dy / _len) * move_spd
 	}
 	else {
-		// close enough: land on the target instead of overshooting
 		x_spd = _dx
 		y_spd = _dy
 	}
 
-	// face movement direction, with a deadzone to stop flip-flopping
 	if (_dx > 1) image_xscale = 1
 	else if (_dx < -1) image_xscale = -1
 
@@ -46,5 +44,5 @@ function scr_Enemy_Movement(move_to_x, move_to_y){
 	else {
 		y = _new_y
 	}
-	#endregion
+
 }

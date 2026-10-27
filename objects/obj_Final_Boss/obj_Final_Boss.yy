@@ -9,7 +9,10 @@
     "name":"Final Boss",
     "path":"folders/Objects/Enemies/Final Boss.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_Field_Boss_Enemy_Parent",
+    "path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

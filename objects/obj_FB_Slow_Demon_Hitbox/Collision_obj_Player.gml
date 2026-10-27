@@ -1,17 +1,26 @@
 if instance_exists(obj_Player) and instance_exists(obj_Field_Boss_Slow_Demon){
-	if obj_Player.playerAttacking and obj_Player.image_index == 2 and obj_Field_Boss_Slow_Demon.state != "hurt"
-	and obj_Field_Boss_Slow_Demon.state != "death" and obj_Field_Boss_Slow_Demon.hit_cooldown_timer <= 0 {
-		obj_Field_Boss_Slow_Demon.hit_cooldown_timer = obj_Field_Boss_Slow_Demon.hit_cooldown
-		obj_Field_Boss_Slow_Demon.health_points -= obj_Player.damage
-		obj_Field_Boss_Slow_Demon.is_attacking = false
-		image_index = 0
-		image_speed = 1
+	var _boss = obj_Field_Boss_Slow_Demon
 
-		if (obj_Field_Boss_Slow_Demon.health_points > 0) {
-			obj_Field_Boss_Slow_Demon.state = "hurt"
+	if obj_Player.playerAttacking and floor(obj_Player.image_index) == 2
+	and _boss.state != "hurt" and _boss.state != "death" and _boss.hit_cooldown_timer <= 0 {
+
+		_boss.hit_cooldown_timer = _boss.hit_cooldown
+		_boss.health_points -= obj_Player.damage
+
+		// cancel whatever attack was in progress
+		_boss.is_attacking = false
+		_boss.is_comboing = false
+		_boss.mask_index = -1 // back to its own sprite mask; see note below
+		_boss.image_index = 0
+		_boss.image_speed = 1
+
+		if (_boss.health_points > 0) {
+			_boss.state = "hurt"
+			_boss.is_hurt = true
 		}
 		else {
-			obj_Field_Boss_Slow_Demon.state = "death"
+			_boss.state = "death"
+			_boss.is_dying = true
 		}
 	}
 }

@@ -19,10 +19,10 @@ function scr_Inventory_Database(){
 		return _def;
 	}
 
-	item_define("potion", "Health Potion", spr_Item_Potion, 10, true, obj_Potion, 0, 30, 0);
-	item_define("apple", "Apple", spr_Item_Mushroom, 4, true, obj_Apple, 10, 0, 0);
-	item_define("bread", "Bread", spr_Item_Bread, 4, true, obj_Bread, 30, 0, 0);
-	item_define("mushroom", "Mushroom", spr_Item_Apple, 4, true, obj_Mushroom, 15, 0, 0);
+	item_define("potion", "Health Potion", spr_Item_Potion, 1, true, obj_Potion, 0, 30, 0);
+	item_define("apple", "Apple", spr_Item_Mushroom, 1, true, obj_Apple, 10, 0, 0);
+	item_define("bread", "Bread", spr_Item_Bread, 1, true, obj_Bread, 30, 0, 0);
+	item_define("mushroom", "Mushroom", spr_Item_Apple, 1, true, obj_Mushroom, 15, 0, 0);
 	item_define("chest", "Chest", spr_chest, 1, false, noone, 0, 0, 0);
 
 }

@@ -23,15 +23,17 @@ switch state{
 						dist_to_player = point_distance(x,y, obj_Player.x, obj_Player.y)
 						if dist_to_player <= attack_range{
 							state = "attacking"
-							sprite_index = choose(attack1_anim, attack2_anim, attack3_anim)
-							image_index = 0
-							if sprite_index == attack1_anim{
+							attack_choice = irandom(2)
+							if attack_choice == 0{
+								sprite_index = attack1_anim
 								mask_index = attack1_hitbox
 							}
-							else if sprite_index == attack2_anim{
+							else if attack_choice == 1{
+								sprite_index = attack2_anim
 								mask_index = attack2_hitbox
 							}
 							else{
+								sprite_index = attack3_anim
 								mask_index = attack3_hitbox	
 							}
 						}
@@ -91,7 +93,7 @@ switch state{
 	case "death":
 		image_speed = 0
 		image_index = image_number - 1
-		alarm[1] = game_get_speed(gamespeed_fps) * 10
+		alarm[1] = game_get_speed(gamespeed_fps) * 4
 		break
 }
 

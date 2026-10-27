@@ -5,6 +5,9 @@ if instance_exists(obj_Player){
 	}
 	else{
 		player_in_arena = false	
+		if health_points != max_hp{
+			health_points = clamp(health_points+max_hp, 0, max_hp)
+		}
 	}
 }
 
@@ -21,6 +24,8 @@ switch state{
 		
 	case "attacking":
 		if not is_attacking and not is_dying and not is_hurt{
+			image_index = 0
+			image_speed = 1
 			is_attacking = true
 			will_combo = irandom(1)
 			if will_combo == 1{
@@ -29,14 +34,17 @@ switch state{
 				mask_index = attack1_hitbox
 			}
 			else{
-				attack_choice = choose(attack1_anim, attack2_anim,attack3_anim)
-				if sprite_index == attack1_anim{
+				attack_choice = irandom(2)
+				if attack_choice == 0{
+					sprite_index = attack1_anim
 					mask_index = attack1_hitbox
 				}
-				else if sprite_index == attack2_anim{
+				else if attack_choice == 1{
+					sprite_index = attack2_anim
 					mask_index = attack2_hitbox
 				}
 				else{
+					sprite_index = attack3_anim
 					mask_index = attack3_hitbox	
 				}
 			}

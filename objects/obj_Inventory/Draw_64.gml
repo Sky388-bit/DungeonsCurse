@@ -19,17 +19,34 @@ else if displayed{
     // draw book (centered)
     draw_sprite(spr_spellbook, 0, gui_x, gui_y);
 
-    // define page area (adjust these numbers to match your sprite artwork)
+    // define page area
     var page_left   = book_left + 36;
     var page_top    = book_top  + 18;
     var page_width  = book_w - 40;
     var page_height = book_h - 36;
 
-    // slot sizing and spacing for 16x16 boxes
-    var slot_size = 18;        // sprite size (16x16)
-    var slot_spacing = 28;     // distance between slot centers (tweak for padding)
+    // slot sizing and spacing
+    var slot_size = 18;        // sprite size 
+    var slot_spacing = 28;     // distance between slot centers 
     var half_slot = slot_size / 2;
-
+	
+	//Quest Section
+	draw_set_colour(c_dkgray)
+	draw_set_font(FontForQuests)
+	
+	//gold key
+	draw_sprite_ext(spr_checkbox, global.gold_key_picked_up, gui_x+16, gui_y-59,.6,.6,0,c_white,.8)
+	draw_text_transformed(gui_x+30, gui_y-60, "Find the gold key", .5,.5,0)
+	
+	//blue key
+	draw_sprite_ext(spr_checkbox, global.water_key_picked_up, gui_x+16, gui_y-39,.6,.6,0,c_white,.8)
+	draw_text_transformed(gui_x+30, gui_y-40, "Find the blue key", .5,.5,0)
+	
+	//red key
+	draw_sprite_ext(spr_checkbox, global.fire_key_picked_up, gui_x+16, gui_y-19,.6,.6,0,c_white,.8)
+	draw_text_transformed(gui_x+30, gui_y-20, "Find the red key", .5,.5,0)
+	
+	
     // draw inventory slots
     for (var i = 0; i < INVENTORY_SLOTS; i++) {
         // compute center position for each slot

@@ -19,4 +19,6 @@ fightbox_posx = x + 400
 fightbox_posy = y + 320
 fightbox_negx = x - 400
 fightbox_negy = y - 320
+
+
 alarm[0] = game_get_speed(gamespeed_fps) * scan_timer
