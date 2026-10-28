@@ -1,19 +1,23 @@
 {
   "$GMObject":"",
   "%Name":"obj_FB_Slow_Demon_Hitbox",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_Player","path":"objects/obj_Player/obj_Player.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"obj_FB_Slow_Demon_Hitbox",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Boss_Body_Hitbox","path":"objects/obj_Boss_Body_Hitbox/obj_Boss_Body_Hitbox.yy",},"propertyId":{"name":"boss_object","path":"objects/obj_Boss_Body_Hitbox/obj_Boss_Body_Hitbox.yy",},"resource":{"name":"obj_Field_Boss_Slow_Demon","path":"objects/obj_Field_Boss_Slow_Demon/obj_Field_Boss_Slow_Demon.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"obj_Field_Boss_Slow_Demon",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Boss_Body_Hitbox","path":"objects/obj_Boss_Body_Hitbox/obj_Boss_Body_Hitbox.yy",},"propertyId":{"name":"boss_body","path":"objects/obj_Boss_Body_Hitbox/obj_Boss_Body_Hitbox.yy",},"resource":{"name":"spr_Demon_FB_hitbox","path":"sprites/spr_Demon_FB_hitbox/spr_Demon_FB_hitbox.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_Demon_FB_hitbox",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Boss_Body_Hitbox","path":"objects/obj_Boss_Body_Hitbox/obj_Boss_Body_Hitbox.yy",},"propertyId":{"name":"armor_value","path":"objects/obj_Boss_Body_Hitbox/obj_Boss_Body_Hitbox.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"10",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Boss_Body_Hitbox","path":"objects/obj_Boss_Body_Hitbox/obj_Boss_Body_Hitbox.yy",},"propertyId":{"name":"armor_time","path":"objects/obj_Boss_Body_Hitbox/obj_Boss_Body_Hitbox.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"5",},
+  ],
   "parent":{
     "name":"Field Boss",
     "path":"folders/Objects/Enemies/Field Boss.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_Boss_Body_Hitbox",
+    "path":"objects/obj_Boss_Body_Hitbox/obj_Boss_Body_Hitbox.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

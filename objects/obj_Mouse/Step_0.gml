@@ -50,3 +50,7 @@ if (contextMenuOpen and mouse_check_button_pressed(mb_left)) {
     contextMenuOpen = false
     if (_clickedSomething) exit
 }
+
+if room == Main_Menu{
+	
+}

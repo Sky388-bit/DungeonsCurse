@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_Load_Game",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_Load_Game",
+  "parent":{
+    "name":"Buttons",
+    "path":"folders/Scripts/Game/Menus/Buttons.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

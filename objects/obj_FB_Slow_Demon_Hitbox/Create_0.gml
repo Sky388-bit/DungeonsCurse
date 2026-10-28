@@ -1,1 +1,0 @@
-mask_index = spr_Demon_FB_hitbox

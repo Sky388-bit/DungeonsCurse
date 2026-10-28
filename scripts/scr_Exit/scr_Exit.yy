@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_Exit",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_Exit",
+  "parent":{
+    "name":"Buttons",
+    "path":"folders/Scripts/Game/Menus/Buttons.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

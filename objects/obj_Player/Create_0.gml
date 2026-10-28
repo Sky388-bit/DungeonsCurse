@@ -27,3 +27,5 @@ hurt_anim = false
 global.can_hit_player = true
 global.player_hit = 60
 global.player_hit_cooldown = 0
+
+end_game_button = false

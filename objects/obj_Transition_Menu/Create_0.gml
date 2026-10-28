@@ -1,6 +1,7 @@
 current_pic = 0
 can_advance = false
 
+current_slide = 0
 fade_alpha = 0
 fade_state = 0      
 fade_speed = 0.01 

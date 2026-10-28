@@ -24,5 +24,9 @@ if not global.PlayerSprinting{
 
 
 if global.PlayerHealth == 0{
-	game_end()	
+	if not end_game_button{
+		move_spd = 0
+		end_game_button = true
+		instance_create_layer(obj_Player.x, obj_Player.y, "Doors", obj_Button_Exit)
+	}
 }
