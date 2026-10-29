@@ -1,4 +1,4 @@
 if canPickUp{
-	global.fire_key_picked_up = true
+	global.skeleton_key_picked_up = true
 	instance_destroy()
 }

@@ -27,6 +27,7 @@ if instance_exists(obj_Player) and instance_exists(boss_object){
 		else{
 			if not armor_alarm{
 				armor_alarm = true
+				_boss.armor_active = true
 				alarm[0] = game_get_speed(gamespeed_fps) * armor_time
 			}
 			_boss.hit_cooldown_timer = _boss.hit_cooldown

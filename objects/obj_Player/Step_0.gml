@@ -27,6 +27,20 @@ if global.PlayerHealth == 0{
 	if not end_game_button{
 		move_spd = 0
 		end_game_button = true
-		instance_create_layer(obj_Player.x, obj_Player.y, "Doors", obj_Button_Exit)
+		gui_w = display_get_gui_width()
+		gui_h = display_get_height()
+		instance_create_layer(gui_w/2, gui_h/2, "Doors", obj_Button_Exit_Map)
 	}
+}
+
+if shield_hit_timer > 0{
+	can_hit_shield = false
+	shield_hit_timer = clamp(shield_hit_timer -1, 0, shield_hit_cooldown)	
+}
+else{
+	can_hit_shield = true	
+}
+
+if shielding{
+	global.can_hit_player = false
 }

@@ -1,3 +1,15 @@
 if canOpen{
 	image_index = 1
 }
+else if point_distance(x,y,obj_Player.x, obj_Player.y) < 48{
+	choice = irandom(2)
+	if choice == 0{
+		startDialogue("Door Locked1")
+	}
+	else if choice == 1{
+		startDialogue("Door Locked2")
+	}
+	else if choice == 2{
+		startDialogue("Door Locked3")
+	}
+}

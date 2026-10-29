@@ -30,3 +30,7 @@ global.player_hit = 60
 global.player_hit_cooldown = 0
 
 end_game_button = false
+
+shield_hit_timer = 0
+shield_hit_cooldown = 40
+can_hit_shield = true

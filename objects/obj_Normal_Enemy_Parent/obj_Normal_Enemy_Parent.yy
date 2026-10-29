@@ -57,6 +57,7 @@
     {"$GMObjectProperty":"v2","%Name":"hit_cooldown_timer","filters":[],"listItems":[],"multiselect":false,"name":"hit_cooldown_timer","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"attack1_damage","filters":[],"listItems":[],"multiselect":false,"name":"attack1_damage","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"attack2_damage","filters":[],"listItems":[],"multiselect":false,"name":"attack2_damage","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
+    {"$GMObjectProperty":"v2","%Name":"drops_item1","filters":[],"listItems":[],"multiselect":false,"name":"drops_item1","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
