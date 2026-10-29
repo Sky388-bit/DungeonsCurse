@@ -1,5 +1,5 @@
 if global.PlayerHunger > 0{
-	global.PlayerHunger = global.PlayerHunger - 1;
+	global.PlayerHunger = global.PlayerHunger - 4;
 }
 else{
 	if global.PlayerHealth > 3{

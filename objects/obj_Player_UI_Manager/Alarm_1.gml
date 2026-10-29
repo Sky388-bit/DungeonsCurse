@@ -1,7 +1,6 @@
-if global.PlayerMana < 100{
-	global.PlayerMana += 2
-}
-else{
-	global.PlayerMana = 100	
+if instance_exists(obj_Player_UI_Manager) and instance_exists(obj_Player){
+	if global.PlayerMana < 100 and not obj_Player.shielding{
+		global.PlayerMana = clamp(global.PlayerMana +5, 0, 100) 
+	}
 }
 alarm[1] = game_get_speed(gamespeed_fps) * mana_tick

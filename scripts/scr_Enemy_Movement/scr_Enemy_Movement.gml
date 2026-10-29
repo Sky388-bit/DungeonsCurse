@@ -1,6 +1,9 @@
 function scr_Enemy_Movement(move_to_x, move_to_y){
 	sprite_index = walk_anim
 
+	if body_mask != noone{
+		mask_index = body_mask
+	}
 	var _dx = move_to_x - x_precise
 	var _dy = move_to_y - y_precise
 	var _len = point_distance(0, 0, _dx, _dy)
@@ -14,8 +17,12 @@ function scr_Enemy_Movement(move_to_x, move_to_y){
 		y_spd = _dy
 	}
 
-	if (_dx > 1) image_xscale = 1
-	else if (_dx < -1) image_xscale = -1
+	if (_dx > 1){
+		image_xscale = 1
+	}
+	else if (_dx < -1){
+		image_xscale = -1
+	}
 
 	x_precise += x_spd
 	y_precise += y_spd

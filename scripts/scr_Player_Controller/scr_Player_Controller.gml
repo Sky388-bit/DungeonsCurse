@@ -55,6 +55,7 @@ function scr_Player_Controller(move_spd){
 		dash_x = 0
 		dash_y = 0
 		canHit = false
+		shielding = false
 		playerAttacking = true
 
 		mouse_dir = point_direction(x, y, mx, my)
@@ -81,23 +82,21 @@ function scr_Player_Controller(move_spd){
 		
 	}
 	
-	//Ranged Attack
-	if _key_attack_ranged and canHit and global.InventoryOpen == false and global.PlayerMana >= 5 and not isHit{
-		global.PlayerMana = clamp(global.PlayerMana - 5, 0, 100)
+	//Sheild
+	if _key_attack_ranged and not playerAttacking and global.InventoryOpen == false and global.PlayerMana >= 5 and not isHit{
 		x_spd = 0
 		y_spd = 0
 		dash_x = 0
 		dash_y = 0
 		canHit = false
-		playerAttacking = true
+		playerAttacking = false
 		
-		mouse_dir = point_direction(x, y, mx, my)
-		var proj = instance_create_layer(obj_Player.x, obj_Player.y, "Instances", obj_Player_Projectile)
-		
-		proj.image_angle = mouse_dir
-		proj.direction = mouse_dir
-		alarm[0] = 20
-		
+		shielding = true
+	}
+	
+	if mouse_check_button_released(mb_right){
+		shielding = false	
+		canHit = true
 	}
 	
 	//Dash
@@ -106,6 +105,7 @@ function scr_Player_Controller(move_spd){
 	and global.PlayerStamina >20 and not isHit{
 		global.PlayerStamina = clamp(global.PlayerStamina - 18, 0 , 100)
 		is_dashing = true
+		shielding = false
 		dash_timer = dash_duration
 		dash_cooldown_timer = dash_cooldown
 		var len = point_distance(0, 0, _move_x, _move_y)

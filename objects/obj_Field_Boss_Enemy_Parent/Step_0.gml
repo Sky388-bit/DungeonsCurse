@@ -8,6 +8,7 @@ if instance_exists(obj_Player){
 		if health_points != max_hp{
 			health_points = clamp(health_points+max_hp, 0, max_hp)
 		}
+		state = "recall"
 	}
 }
 

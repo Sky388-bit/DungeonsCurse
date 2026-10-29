@@ -1,6 +1,8 @@
 x_precise = x
 y_precise = y
 
+body_mask = noone
+
 state = "idle"
 is_hurt = false
 is_dying = false

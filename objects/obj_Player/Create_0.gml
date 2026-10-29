@@ -4,6 +4,7 @@ x_precise = x;
 y_precise = y;
 
 sprinting = false
+shielding = false
 
 //Dash Variables
 dash_speed = 3

@@ -1,5 +1,25 @@
 if instance_exists(obj_Player){
-	if state == "attacking" and global.can_hit_player{
+	if state == "attacking" and obj_Player.shielding{
+		if sprite_index == attack1_anim{
+			global.PlayerMana = clamp(global.PlayerMana - attack1_damage, 0, 100)
+			if global.PlayerMana < 1{
+				obj_Player.shielding = false
+			}
+		}
+		else if sprite_index == attack2_anim{
+			global.PlayerMana = clamp(global.PlayerMana - attack2_damage, 0, 100)
+			if global.PlayerMana < 1{
+				obj_Player.shielding = false
+			}
+		}
+		else if sprite_index == attack3_anim{
+			global.PlayerMana = clamp(global.PlayerMana - attack3_damage, 0, 100)
+			if global.PlayerMana < 1{
+				obj_Player.shielding = false
+			}
+		}
+	}
+	else if state == "attacking" and global.can_hit_player{
 		if image_index > 2{
 			if sprite_index == attack1_anim{
 				if attack1_damage >= obj_Player.armor_value{

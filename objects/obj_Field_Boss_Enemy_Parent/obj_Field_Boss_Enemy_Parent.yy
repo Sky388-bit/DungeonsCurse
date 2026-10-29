@@ -45,6 +45,7 @@
     {"$GMObjectProperty":"v2","%Name":"attack2_hitbox","filters":[],"listItems":[],"multiselect":false,"name":"attack2_hitbox","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
     {"$GMObjectProperty":"v2","%Name":"attack3_hitbox","filters":[],"listItems":[],"multiselect":false,"name":"attack3_hitbox","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
     {"$GMObjectProperty":"v2","%Name":"drops_item","filters":[],"listItems":[],"multiselect":false,"name":"drops_item","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"body_mask","filters":[],"listItems":[],"multiselect":false,"name":"body_mask","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
