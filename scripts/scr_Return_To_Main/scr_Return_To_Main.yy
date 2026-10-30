@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_Return_To_Main",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_Return_To_Main",
+  "parent":{
+    "name":"Buttons",
+    "path":"folders/Scripts/Game/Menus/Buttons.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

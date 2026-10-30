@@ -21,6 +21,6 @@ fightbox_negx = x - 400
 fightbox_negy = y - 320
 
 armor_active =false
-
+normal_move_speed = move_spd
 
 alarm[0] = game_get_speed(gamespeed_fps) * scan_timer

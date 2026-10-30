@@ -34,3 +34,8 @@ end_game_button = false
 shield_hit_timer = 0
 shield_hit_cooldown = 40
 can_hit_shield = true
+
+
+normal_move_speed = move_spd
+
+playerDead = false

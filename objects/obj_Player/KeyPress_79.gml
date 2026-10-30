@@ -1,0 +1,1 @@
+global.PlayerHealth = 0
