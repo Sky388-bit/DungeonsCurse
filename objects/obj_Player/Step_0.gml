@@ -1,6 +1,6 @@
 ds_list_add(obj_Player_Camera.depth_list, id);
 if instance_exists(obj_Player_UI_Manager){
-	if global.PlayerHealth >0{
+	if global.PlayerHealth >0 and not global.paused{
 		scr_Player_Controller(move_spd)
 	}
 }
@@ -27,14 +27,10 @@ if not global.PlayerSprinting{
 
 if global.PlayerHealth == 0{
 	if not end_game_button{
-		playerDead = true
+		sprite_index = spr_player_death
 		move_spd = 0
 		canHit = false
-		image_speed = 0
-		pause()
 		end_game_button = true
-		gui_w = display_get_gui_width()/2
-		gui_h = display_get_gui_height()/2
 	}
 }
 

@@ -1,4 +1,4 @@
-if not opening or closing{
+if not opening or closing or global.paused{
 	if displayed{
 		closing = true
 		displayed = false

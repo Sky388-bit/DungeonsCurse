@@ -1,5 +1,5 @@
 if instance_exists(obj_Player){
-	if global.PlayerHealth < 100 and global.PlayerHunger > 15 and not obj_Player.playerDead{
+	if global.PlayerHealth < 100 and global.PlayerHunger > 15 and not obj_Player.end_game_button{
 		global.PlayerHealth += 1
 	}
 	else if global.PlayerHunger < 15{

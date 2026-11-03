@@ -22,42 +22,44 @@ if instance_exists(obj_Player){
 	}
 	else if state == "attacking" and global.can_hit_player{
 		if image_index > 2{
-			if sprite_index == attack1_anim{
-				if obj_Player.playerAttacking{
-					if attack1_damage >= obj_Player.armor_value{
+			if global.PlayerHealth > 0{
+				if sprite_index == attack1_anim{
+					if obj_Player.playerAttacking{
+						if attack1_damage >= obj_Player.armor_value{
+							obj_Player.isHit = true	
+						}
+					}
+					else{
 						obj_Player.isHit = true	
 					}
+					global.PlayerHealth = clamp(global.PlayerHealth - attack1_damage, 0, 100)
 				}
-				else{
-					obj_Player.isHit = true	
-				}
-				global.PlayerHealth = clamp(global.PlayerHealth - attack1_damage, 0, 100)
-			}
-			else if sprite_index == attack2_anim{
-				if obj_Player.playerAttacking{
-					if attack2_damage >= obj_Player.armor_value{
+				else if sprite_index == attack2_anim{
+					if obj_Player.playerAttacking{
+						if attack2_damage >= obj_Player.armor_value{
+							obj_Player.isHit = true	
+						}
+					}
+					else{
 						obj_Player.isHit = true	
 					}
-				}
-				else{
-					obj_Player.isHit = true	
-				}
 
-				global.PlayerHealth = clamp(global.PlayerHealth - attack2_damage, 0, 100)
-			}
-			else if sprite_index == attack3_anim{
-				if obj_Player.playerAttacking{
-					if attack3_damage >= obj_Player.armor_value{
+					global.PlayerHealth = clamp(global.PlayerHealth - attack2_damage, 0, 100)
+				}
+				else if sprite_index == attack3_anim{
+					if obj_Player.playerAttacking{
+						if attack3_damage >= obj_Player.armor_value{
+							obj_Player.isHit = true	
+						}
+					}
+					else{
 						obj_Player.isHit = true	
 					}
+					global.PlayerHealth = clamp(global.PlayerHealth - attack3_damage, 0, 100)
 				}
-				else{
-					obj_Player.isHit = true	
-				}
-				global.PlayerHealth = clamp(global.PlayerHealth - attack3_damage, 0, 100)
-			}
 		 
-			global.player_hit_cooldown = global.player_hit
+				global.player_hit_cooldown = global.player_hit
+			}
 		}
 	}
 

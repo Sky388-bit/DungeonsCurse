@@ -15,14 +15,16 @@ if instance_exists(obj_Player){
 		}
 	}
 	else if state == "attacking" and global.can_hit_player and not obj_Player.playerAttacking{
-		obj_Player.isHit = true
-		if sprite_index == attack1_anim{
-			global.PlayerHealth = clamp(global.PlayerHealth - attack1_damage, 0, 100)
+		if global.PlayerHealth > 0{
+			obj_Player.isHit = true
+			if sprite_index == attack1_anim{
+				global.PlayerHealth = clamp(global.PlayerHealth - attack1_damage, 0, 100)
+			}
+			else if sprite_index == attack2_anim{
+				global.PlayerHealth = clamp(global.PlayerHealth - attack2_damage, 0, 100)
+			}
+			global.player_hit_cooldown = global.player_hit
 		}
-		else if sprite_index == attack2_anim{
-			global.PlayerHealth = clamp(global.PlayerHealth - attack2_damage, 0, 100)
-		}
-		global.player_hit_cooldown = global.player_hit
 	}
 	
 	
