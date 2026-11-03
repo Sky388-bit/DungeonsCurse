@@ -28,7 +28,12 @@ switch state{
 			image_index = 0
 			image_speed = 1
 			is_attacking = true
-			will_combo = irandom(1)
+			if health_points < max_hp/2{
+				will_combo = 1
+			}
+			else{
+				will_combo = 0	
+			}
 			if will_combo == 1{
 				is_comboing = true
 				sprite_index = attack1_anim

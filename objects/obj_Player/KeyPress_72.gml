@@ -1,0 +1,1 @@
+InventoryUsePotion(obj_Inventory)

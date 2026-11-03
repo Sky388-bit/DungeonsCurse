@@ -100,3 +100,27 @@ function InventoryConsume(rootObject, slot){
 	    return true
 	}
 }
+
+function InventoryUsePotion(rootObject){
+	if instance_exists(rootObject){	
+		var _i = InventorySearch(rootObject, "potion")
+		if _i != -1{
+		    var _slotData = rootObject.inventory[_i]
+		    if (_slotData == -1) return false
+
+		    var _def = global.itemDefs[? _slotData.itemId]
+		    if (!_def.consumable) return false
+			
+			if global.PlayerHealth >= 100 return false
+			
+		    _slotData.amount -= 1
+			global.PlayerHealth = clamp(global.PlayerHealth + _def.healthValue, 0, 100)
+		    if (_slotData.amount <= 0) {
+		        with (rootObject) inventory[_i] = -1
+		    }
+		
+		    return true
+		}
+	}
+}
+

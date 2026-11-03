@@ -11,4 +11,5 @@ if player_in_arena{
 	if armor_active{
 		draw_sprite_part(spr_Boss_Armor_Bar, 0,0,0, health_fill,17, 65.5,0)
 	}
+	
 } 

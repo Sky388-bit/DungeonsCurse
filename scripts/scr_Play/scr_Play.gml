@@ -1,6 +1,6 @@
 function scr_Play(){
 	if room == Main_Menu{
-		room_goto(Menu_to_Map_transition)
+		room_goto(Lore_explainer)
 	}
 	else if room == Main_Map{
 		unpause()

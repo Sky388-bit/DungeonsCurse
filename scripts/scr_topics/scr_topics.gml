@@ -27,3 +27,19 @@ global.topics[$ "Door Locked3"] = [
 	TEXT("You don't have the right key for this door.")
 ]
 
+global.topics[$ "Boss Door Locked"] = [
+	TEXT("You don't have the keys needed to open this door yet.")
+]
+
+global.topics[$ "Lore Explainer1"] = [
+	TEXT("The dungeon is over run with monsters."),
+	TEXT("The king sent an adventuring party to clear it out and report back."),
+	TEXT("They never returned."),
+	TEXT("You have been tasked by the king to find out what has happened to the adventurers.")
+]
+
+global.topics[$ "Lore Explainer2"] = [
+	TEXT("Upon entering the dungeon, you hear a familiar sound behind you."),
+	TEXT("You turn around and see a massive arcane lock in the archway you just walked under."),
+	TEXT("You are trapped. Doomed to share the same fate as the adventurers before you.")
+]

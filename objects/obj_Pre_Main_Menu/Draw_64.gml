@@ -1,0 +1,1 @@
+draw_sprite(spr_Fix_Display, 0, gui_x, gui_y)

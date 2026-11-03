@@ -7,3 +7,6 @@ if playerAtDoor and canOpen{
 		sprite_index = spr_boss_door_openning
 	}
 }
+else if playerAtDoor and not canOpen{
+	startDialogue("Boss Door Locked")
+}

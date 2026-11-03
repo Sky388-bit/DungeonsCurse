@@ -93,6 +93,7 @@ switch state{
 	case "death":
 		image_speed = 0
 		image_index = image_number - 1
+		dead = true
 		alarm[1] = game_get_speed(gamespeed_fps) * 4
 		break
 }
