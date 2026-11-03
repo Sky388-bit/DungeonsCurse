@@ -46,7 +46,9 @@
   "physicsShape":1,
   "physicsShapePoints":[],
   "physicsStartAwake":true,
-  "properties":[],
+  "properties":[
+    {"$GMObjectProperty":"v2","%Name":"body_mask","filters":[],"listItems":[],"multiselect":false,"name":"body_mask","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"spr_slime_body","path":"sprites/spr_slime_body/spr_slime_body.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"spr_slime_body","varType":5,},
+  ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,

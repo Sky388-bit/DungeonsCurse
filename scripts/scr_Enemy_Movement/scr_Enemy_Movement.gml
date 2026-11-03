@@ -1,8 +1,20 @@
 function scr_Enemy_Movement(move_to_x, move_to_y){
 	sprite_index = walk_anim
-
+	var _old_mask = mask_index
+	
 	if body_mask != noone{
 		mask_index = body_mask
+	}
+	
+	if (place_meeting(x, y, obj_Wall)) {
+		for (var _r = 1; _r <= 8; _r++) {
+			if (!place_meeting(x + _r, y, obj_Wall)) { x += _r; break }
+			if (!place_meeting(x - _r, y, obj_Wall)) { x -= _r; break }
+			if (!place_meeting(x, y + _r, obj_Wall)) { y += _r; break }
+			if (!place_meeting(x, y - _r, obj_Wall)) { y -= _r; break }
+		}
+		x_precise = x
+		y_precise = y
 	}
 	var _dx = move_to_x - x_precise
 	var _dy = move_to_y - y_precise
@@ -51,5 +63,6 @@ function scr_Enemy_Movement(move_to_x, move_to_y){
 	else {
 		y = _new_y
 	}
-
+	
+	mask_index = _old_mask
 }
