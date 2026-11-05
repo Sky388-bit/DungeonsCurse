@@ -4,7 +4,9 @@ global.fire_key_picked_up = false
 global.water_key_picked_up = false
 global.gold_key_picked_up = false
 global.skeleton_key_picked_up = false
+global.textOpen = false
 
+global.tutorial_key_picked_up = false
 
 global.paused = false
 scr_Inventory_Database()

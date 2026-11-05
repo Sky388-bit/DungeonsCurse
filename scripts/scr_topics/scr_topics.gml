@@ -43,3 +43,27 @@ global.topics[$ "Lore Explainer2"] = [
 	TEXT("You turn around and see a massive arcane lock in the archway you just walked under."),
 	TEXT("You are trapped. Doomed to share the same fate as the adventurers before you.")
 ]
+
+global.topics[$ "Tutorial1"] = [
+	TEXT("Press Space to advance dialogue."),
+	TEXT("You can interact with objects by pressing F.")
+]
+
+global.topics[$ "Tutorial2"] = [
+	TEXT("Use E to open your inventory and to see your quests."),
+	TEXT("Right click items to pull up a menu for them. "),
+	TEXT("Consuming them will give you health, mana, or food, depending on the item."),
+	TEXT("H will consume any health potions in your inventory.")
+]
+
+global.topics[$ "Tutorial3"] = [
+	TEXT("Left click to attack in the direction of your mouse."),
+	TEXT("Hold right click to shield yourself from attacks."),
+	TEXT("Press space to dash. You cannot take damage while in your dash.")
+]
+
+global.topics[$ "Tutorial4"] = [
+	TEXT("Portals can be destroyed by attacking their pylon."),
+	TEXT("The longer you take to find portals, the more enemies they spawn."),
+	
+]

@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_table",
   "bboxMode":2,
-  "bbox_bottom":6,
+  "bbox_bottom":9,
   "bbox_left":0,
   "bbox_right":64,
   "bbox_top":2,

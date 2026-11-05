@@ -1,5 +1,5 @@
 confirm_key = vk_space
-
+global.textOpen = true
 margin = 16
 padding = 8
 width = display_get_gui_width() - margin *2

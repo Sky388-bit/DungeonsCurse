@@ -7,8 +7,8 @@ else if global.PlayerHunger < 60 and global.PlayerHunger >= 40{
 else if global.PlayerHunger < 40 and global.PlayerHunger >= 20{
 	food_sprite = 2
 }
-else{
-		food_sprite = 3
+else if global.PlayerHunger < 20{
+	food_sprite = 3
 }
 
 if global.PlayerSprinting{

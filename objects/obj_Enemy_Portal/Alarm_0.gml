@@ -1,4 +1,5 @@
 choice = irandom(3)
+
 switch choice{
 	case 0:
 		instance_create_layer(x, y +10, "Enemies", obj_bat)
@@ -16,5 +17,7 @@ switch choice{
 		instance_create_layer(x, y +10, "Enemies", obj_slime)
 		break
 }
-
-alarm[0] = game_get_speed(gamespeed_fps) * 20
+total_spawns++
+if total_spawns < 15 and canSpawn{
+	alarm[0] = game_get_speed(gamespeed_fps) * 20
+}

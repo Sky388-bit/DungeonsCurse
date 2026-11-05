@@ -1,0 +1,1 @@
+global.textOpen = false
