@@ -6,5 +6,5 @@ function scr_Return_To_Main(){
 	if instance_exists(obj_Inventory){
 		obj_Inventory.inventory	= array_create(INVENTORY_SLOTS, -1)
 	}
-	room_goto(Main_Menu)
+	room_goto(Main_Menu_2)
 }

@@ -4,7 +4,7 @@ if instance_exists(obj_Player){
 	}
 	else{
 		if global.PlayerHealth > 3{
-			global.PlayerHealth = floor(global.PlayerHealth - 2)	
+			global.PlayerHealth = floor(global.PlayerHealth - 1)	
 		}
 		else{
 			global.PlayerHealth = 1	

@@ -46,6 +46,10 @@ else if displayed{
 	draw_sprite_ext(spr_checkbox, global.fire_key_picked_up, gui_x+16, gui_y-19,.6,.6,0,c_white,.8)
 	draw_text_transformed(gui_x+30, gui_y-20, "Find the red key", .5,.5,0)
 	
+	//final boss
+	draw_sprite_ext(spr_checkbox, 0, gui_x+16, gui_y+1,.6,.6,0,c_white,.8)
+	draw_text_transformed(gui_x+30, gui_y, "Beat the lord of the", .5,.5,0)
+	draw_text_transformed(gui_x+30, gui_y+10, "dungeon", .5,.5,0)
 	
     // draw inventory slots
     for (var i = 0; i < INVENTORY_SLOTS; i++) {

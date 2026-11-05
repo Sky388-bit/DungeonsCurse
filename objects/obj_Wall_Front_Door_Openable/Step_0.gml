@@ -6,7 +6,7 @@ if instance_exists(obj_Player){
 		if global.skeleton_key_picked_up{
 			canOpen = true		
 		}
-		else if room == Tutorial{
+		else if room == Tutorial_6{
 			canOpen = true	
 		}
 	}

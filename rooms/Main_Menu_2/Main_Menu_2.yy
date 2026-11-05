@@ -1,15 +1,15 @@
 {
   "$GMRoom":"v1",
-  "%Name":"Main_Menu",
+  "%Name":"Main_Menu_2",
   "creationCodeFile":"",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_34B0892F","path":"rooms/Main_Menu/Main_Menu.yy",},
-    {"name":"inst_6C835D6C","path":"rooms/Main_Menu/Main_Menu.yy",},
-    {"name":"inst_1B94BC29","path":"rooms/Main_Menu/Main_Menu.yy",},
-    {"name":"inst_26B8CE07","path":"rooms/Main_Menu/Main_Menu.yy",},
+    {"name":"inst_34B0892F","path":"rooms/Main_Menu_2/Main_Menu_2.yy",},
+    {"name":"inst_6C835D6C","path":"rooms/Main_Menu_2/Main_Menu_2.yy",},
+    {"name":"inst_1B94BC29","path":"rooms/Main_Menu_2/Main_Menu_2.yy",},
+    {"name":"inst_26B8CE07","path":"rooms/Main_Menu_2/Main_Menu_2.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -23,7 +23,7 @@
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_Main_Menu_Background","path":"sprites/spr_Main_Menu_Background/spr_Main_Menu_Background.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
-  "name":"Main_Menu",
+  "name":"Main_Menu_2",
   "parent":{
     "name":"Rooms",
     "path":"folders/Rooms.yy",

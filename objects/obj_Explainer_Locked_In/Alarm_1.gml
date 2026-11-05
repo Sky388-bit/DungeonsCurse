@@ -1,1 +1,1 @@
-room_goto(Tutorial)
+room_goto(Tutorial_6)

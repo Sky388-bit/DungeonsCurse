@@ -8,7 +8,7 @@ global.PlayerSprinting = false
 food_sprite = 0
 cam_width = 480
 cam_height = 270
-
+food_mult = 1
 food_tick = 10
 mana_tick = 1
 health_tick = 3

@@ -51,6 +51,6 @@ if (contextMenuOpen and mouse_check_button_pressed(mb_left)) {
     if (_clickedSomething) exit
 }
 
-if room == Main_Menu{
+if room == Main_Menu_2{
 	
 }

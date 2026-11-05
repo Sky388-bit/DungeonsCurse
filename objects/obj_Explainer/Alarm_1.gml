@@ -1,1 +1,1 @@
-room_goto(Menu_to_Map_transition)
+room_goto(Menu_to_Map_transition_4)

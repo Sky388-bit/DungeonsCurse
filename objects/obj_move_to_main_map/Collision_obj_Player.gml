@@ -1,1 +1,1 @@
-room_goto(Main_Map)
+room_goto(Main_Map_7)
