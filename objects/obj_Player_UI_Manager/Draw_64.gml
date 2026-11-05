@@ -66,3 +66,10 @@ draw_sprite_part(
     stam_w, stam_fill,
     back_left, back_top + stam_src_y
 );
+
+//Map
+if map_shown{
+	gui_x = display_get_gui_width() /2
+	gui_y = display_get_gui_height() /2
+	draw_sprite(spr_Map, 0, gui_x, gui_y)	
+}

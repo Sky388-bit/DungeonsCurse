@@ -3,7 +3,7 @@
   "%Name":"spr_Demon_FB_attack_1_hitbox",
   "bboxMode":0,
   "bbox_bottom":117,
-  "bbox_left":52,
+  "bbox_left":62,
   "bbox_right":175,
   "bbox_top":42,
   "collisionKind":4,

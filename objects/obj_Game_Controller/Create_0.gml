@@ -6,6 +6,8 @@ global.gold_key_picked_up = false
 global.skeleton_key_picked_up = false
 global.textOpen = false
 
+global.InventoryOpen = false
+
 global.tutorial_key_picked_up = false
 
 global.paused = false

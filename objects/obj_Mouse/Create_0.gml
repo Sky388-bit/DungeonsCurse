@@ -1,9 +1,11 @@
-// global mouse state defaults (keep these in obj_Mouse Create)
+// global mouse state defaults
 inventoryHover = -1;
 slotHover = -1;
 inventoryDrag = -1;
 slotDrag = -1;
 itemDrag = -1;
+
+depth = -100
 
 contextMenuOpen = false;
 contextMenuObject = noone;
@@ -60,7 +62,7 @@ mouseOver = function() {
             geo.page_left, geo.page_top,
             geo.page_left + geo.page_width, geo.page_top + geo.page_height)) {
 
-            // slot geometry (must match Draw GUI)
+            // slot geometry
             var slot_size = 18;
             var slot_spacing = 28;
             var cols = rowLength;

@@ -77,17 +77,14 @@ else if displayed{
             draw_set_alpha(1.0);
 
             if (_slot.amount > 1) {
-                // draw amount in top-right of the slot
                 draw_set_halign(fa_right);
                 draw_set_valign(fa_top);
 
-                // outline for readability
                 draw_set_color(c_black);
                 draw_text(xx + half_slot - 1, yy - half_slot + 1, string(_slot.amount));
                 draw_set_color(c_white);
                 draw_text(xx + half_slot,     yy - half_slot,     string(_slot.amount));
 
-                // reset draw state
                 draw_set_halign(fa_left);
                 draw_set_valign(fa_top);
                 draw_set_color(c_white);

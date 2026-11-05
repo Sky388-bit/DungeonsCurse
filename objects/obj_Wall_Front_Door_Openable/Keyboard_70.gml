@@ -1,5 +1,6 @@
 if canOpen{
 	sprite_index = spr_door_open
+	mask_index = spr_door_open_mask
 }
 else if point_distance(x,y,obj_Player.x, obj_Player.y) < 48{
 	choice = irandom(2)

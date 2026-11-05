@@ -51,7 +51,7 @@ global.topics[$ "Tutorial1"] = [
 
 global.topics[$ "Tutorial2"] = [
 	TEXT("Use E to open your inventory and to see your quests."),
-	TEXT("Right click items to pull up a menu for them. "),
+	TEXT("Right click items in the inventory to pull up a menu for them."),
 	TEXT("Consuming them will give you health, mana, or food, depending on the item."),
 	TEXT("H will consume any health potions in your inventory.")
 ]
