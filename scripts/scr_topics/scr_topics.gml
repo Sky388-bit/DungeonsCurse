@@ -53,7 +53,8 @@ global.topics[$ "Tutorial2"] = [
 	TEXT("Use E to open your inventory and to see your quests."),
 	TEXT("Right click items in the inventory to pull up a menu for them."),
 	TEXT("Consuming them will give you health, mana, or food, depending on the item."),
-	TEXT("H will consume any health potions in your inventory.")
+	TEXT("H will consume any health potions in your inventory."),
+	TEXT("Pressing M will open and close your map")
 ]
 
 global.topics[$ "Tutorial3"] = [
@@ -64,6 +65,10 @@ global.topics[$ "Tutorial3"] = [
 
 global.topics[$ "Tutorial4"] = [
 	TEXT("Portals can be destroyed by attacking their pylon."),
-	TEXT("The longer you take to find portals, the more enemies they spawn."),
-	
+	TEXT("The longer you take to find portals, the more enemies they spawn.")
+]
+
+global.topics[$ "Boss Door"] = [
+	TEXT("Beyond this door is the Lord of the Dungeon."),
+	TEXT("Once you enter, you cannot return to this place. Make all neccessary preparations before entering.")
 ]

@@ -178,7 +178,7 @@
     {"id":{"name":"obj_Transition_Menu","path":"objects/obj_Transition_Menu/obj_Transition_Menu.yy",},},
     {"id":{"name":"obj_tut_move","path":"objects/obj_tut_move/obj_tut_move.yy",},},
     {"id":{"name":"obj_Tutorial_key","path":"objects/obj_Tutorial_key/obj_Tutorial_key.yy",},},
-    {"id":{"name":"obj_vase","path":"objects/obj_vase/obj_vase.yy",},},
+    {"id":{"name":"obj_Vase","path":"objects/obj_Vase/obj_Vase.yy",},},
     {"id":{"name":"obj_Wall_Back_Connector_90","path":"objects/obj_Wall_Back_Connector_90/obj_Wall_Back_Connector_90.yy",},},
     {"id":{"name":"obj_Wall_Back","path":"objects/obj_Wall_Back/obj_Wall_Back.yy",},},
     {"id":{"name":"obj_Wall_Front_Arch","path":"objects/obj_Wall_Front_Arch/obj_Wall_Front_Arch.yy",},},
