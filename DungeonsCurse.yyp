@@ -158,6 +158,7 @@
     {"id":{"name":"obj_Pause_Menu","path":"objects/obj_Pause_Menu/obj_Pause_Menu.yy",},},
     {"id":{"name":"obj_pillar","path":"objects/obj_pillar/obj_pillar.yy",},},
     {"id":{"name":"obj_Player_Camera","path":"objects/obj_Player_Camera/obj_Player_Camera.yy",},},
+    {"id":{"name":"obj_Player_Dash_Trail","path":"objects/obj_Player_Dash_Trail/obj_Player_Dash_Trail.yy",},},
     {"id":{"name":"obj_Player_Projectile","path":"objects/obj_Player_Projectile/obj_Player_Projectile.yy",},},
     {"id":{"name":"obj_Player_Shield","path":"objects/obj_Player_Shield/obj_Player_Shield.yy",},},
     {"id":{"name":"obj_Player_UI_Manager","path":"objects/obj_Player_UI_Manager/obj_Player_UI_Manager.yy",},},
