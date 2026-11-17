@@ -1,7 +1,12 @@
 {
   "$GMObject":"",
   "%Name":"obj_Final_Boss",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":1,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":3,"eventType":2,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":1,"eventType":2,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":7,"eventType":7,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_Final_Boss",
   "overriddenProperties":[
@@ -23,7 +28,7 @@
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Normal_Enemy_Parent","path":"objects/obj_Normal_Enemy_Parent/obj_Normal_Enemy_Parent.yy",},"propertyId":{"name":"attack2_damage","path":"objects/obj_Normal_Enemy_Parent/obj_Normal_Enemy_Parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"25",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Field_Boss_Enemy_Parent","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"propertyId":{"name":"attack3_duration","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"60",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Field_Boss_Enemy_Parent","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"propertyId":{"name":"attack3_anim","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"resource":{"name":"spr_Final_Boss_attack_3","path":"sprites/spr_Final_Boss_attack_3/spr_Final_Boss_attack_3.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_Final_Boss_attack_3",},
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Field_Boss_Enemy_Parent","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"propertyId":{"name":"attack3_damage","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"0",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Field_Boss_Enemy_Parent","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"propertyId":{"name":"attack3_damage","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"40",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Field_Boss_Enemy_Parent","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"propertyId":{"name":"name","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Lord of Hell",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Field_Boss_Enemy_Parent","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"propertyId":{"name":"max_hp","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"400",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Field_Boss_Enemy_Parent","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"propertyId":{"name":"attack1_hitbox","path":"objects/obj_Field_Boss_Enemy_Parent/obj_Field_Boss_Enemy_Parent.yy",},"resource":{"name":"spr_Final_Boss_attack_1_hitbox","path":"sprites/spr_Final_Boss_attack_1_hitbox/spr_Final_Boss_attack_1_hitbox.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_Final_Boss_attack_1_hitbox",},

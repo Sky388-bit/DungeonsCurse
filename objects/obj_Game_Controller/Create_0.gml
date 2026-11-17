@@ -11,8 +11,12 @@ global.InventoryOpen = false
 global.tutorial_key_picked_up = false
 
 global.paused = false
+if not instance_exists(obj_Inventory){
+	instance_create_layer(x,y, "Player", obj_Inventory)	
+}
 scr_Inventory_Database()
 
 game_set_speed(60, gamespeed_fps);
 
 randomise()
+

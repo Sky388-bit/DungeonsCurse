@@ -28,3 +28,5 @@ function OpenInventory() {
     }
 }
 
+global.boots_picked_up = false
+global.orb_picked_up = false

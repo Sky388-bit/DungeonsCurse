@@ -25,6 +25,7 @@ else{
 	global.can_hit_player = true
 } 
 
+
 //Dash trail
 if is_dashing{
 	var _trail_obj = instance_create_layer(x, y, "Walls", obj_Player_Dash_Trail)
@@ -33,7 +34,7 @@ if is_dashing{
 		sprite_index = other.sprite_index
 		image_index = other.image_index
 		image_xscale = other.image_xscale
-		image_alpha = 0.7
+		image_alpha = 0.6
 	}	
 }
 //Stamina regen

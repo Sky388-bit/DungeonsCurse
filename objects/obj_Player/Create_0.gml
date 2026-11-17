@@ -26,9 +26,17 @@ isHit = false
 hurt_anim = false
 
 global.can_hit_player = true
-global.player_hit = 60
+global.player_hit = 45
 global.player_hit_cooldown = 0
+if instance_exists(obj_Inventory) and room == Final_Boss_Arena_8{
+	if global.boots_picked_up{
+		move_spd = 1.7	
+	}
 
+	if global.orb_picked_up{
+		damage = 22	
+	}
+}
 end_game_button = false
 
 shield_hit_timer = 0

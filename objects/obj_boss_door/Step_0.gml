@@ -10,5 +10,5 @@ if instance_exists(obj_Player){
 		canInteract = false	
 	}
 }
-playerAtDoor = place_meeting(x, y, obj_Player)
+
 

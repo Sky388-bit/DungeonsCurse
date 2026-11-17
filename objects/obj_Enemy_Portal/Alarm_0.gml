@@ -18,6 +18,6 @@ switch choice{
 		break
 }
 total_spawns++
-if total_spawns < 15 and canSpawn{
+if total_spawns < 10 and canSpawn{
 	alarm[0] = game_get_speed(gamespeed_fps) * 20
 }

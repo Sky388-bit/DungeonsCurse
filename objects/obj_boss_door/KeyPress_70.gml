@@ -1,4 +1,4 @@
-if playerAtDoor and canOpen{
+if canInteract and canOpen{
 	if !spriteChanged{
 		sprite_index = spr_boss_door_unlocked
 		spriteChanged = !spriteChanged
@@ -7,6 +7,6 @@ if playerAtDoor and canOpen{
 		sprite_index = spr_boss_door_openning
 	}
 }
-else if playerAtDoor and not canOpen{
+else if canInteract and not canOpen{
 	startDialogue("Boss Door Locked")
 }

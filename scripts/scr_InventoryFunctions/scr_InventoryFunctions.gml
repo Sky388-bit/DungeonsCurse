@@ -92,7 +92,7 @@ function InventoryConsume(rootObject, slot){
 	    _slotData.amount -= 1
 		global.PlayerHealth = clamp(global.PlayerHealth + _def.healthValue, 0, 100)
 		global.PlayerHunger = clamp(global.PlayerHunger + _def.foodValue, 0, 100)
-		//global.PlayerMana += clamp(global.PlayerMana + _def.manaValue, 0, 100)
+		global.PlayerMana += clamp(global.PlayerMana + _def.manaValue, 0, 100)
 	    if (_slotData.amount <= 0) {
 	        with (rootObject) inventory[slot] = -1
 	    }

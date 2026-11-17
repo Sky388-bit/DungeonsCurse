@@ -1,0 +1,43 @@
+{
+  "$GMObject":"",
+  "%Name":"obj_Swiftness_Boots",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":70,"eventType":9,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
+  "managed":true,
+  "name":"obj_Swiftness_Boots",
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Key_parent","path":"objects/obj_Key_parent/obj_Key_parent.yy",},"propertyId":{"name":"key_global","path":"objects/obj_Key_parent/obj_Key_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"noone",},
+  ],
+  "parent":{
+    "name":"Key Items",
+    "path":"folders/Objects/Items/Key Items.yy",
+  },
+  "parentObjectId":{
+    "name":"obj_Key_parent",
+    "path":"objects/obj_Key_parent/obj_Key_parent.yy",
+  },
+  "persistent":false,
+  "physicsAngularDamping":0.1,
+  "physicsDensity":0.5,
+  "physicsFriction":0.2,
+  "physicsGroup":1,
+  "physicsKinematic":false,
+  "physicsLinearDamping":0.1,
+  "physicsObject":false,
+  "physicsRestitution":0.1,
+  "physicsSensor":false,
+  "physicsShape":1,
+  "physicsShapePoints":[],
+  "physicsStartAwake":true,
+  "properties":[],
+  "resourceType":"GMObject",
+  "resourceVersion":"2.0",
+  "solid":false,
+  "spriteId":{
+    "name":"spr_Swiftness_Boots",
+    "path":"sprites/spr_Swiftness_Boots/spr_Swiftness_Boots.yy",
+  },
+  "spriteMaskId":null,
+  "visible":true,
+}

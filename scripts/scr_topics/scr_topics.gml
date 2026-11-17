@@ -8,7 +8,12 @@ global.topics[$ "Note1"] = [
 ]
 
 global.topics[$ "Note2"] = [
-	TEXT(""), 
+	TEXT("These blasted monsters keep coming, no matter how many I cut down. They got Elwin, and took Dracanae. And who the hell knows where Ansovald has run off to."),
+	TEXT("I knew that half-foot was a coward as soon as I laid eyes on him. If I find him, I'll kill him myself. \n - Xoruk")
+]
+
+global.topics[$ "Note 3"] = [
+	TEXT("")
 ]
 
 global.topics[$ "Light Puzzle Sign"] = [
@@ -71,4 +76,21 @@ global.topics[$ "Tutorial4"] = [
 global.topics[$ "Boss Door"] = [
 	TEXT("Beyond this door is the Lord of the Dungeon."),
 	TEXT("Once you enter, you cannot return to this place. Make all neccessary preparations before entering.")
+]
+
+global.topics[$ "Boots Picked Up"] = [
+	TEXT("As you pick up the boots you feel power course through you. You now feel lighter on your feet than you were before.")
+]
+
+global.topics[$ "Orb Picked Up"] = [
+	TEXT("As you pick up the orb you feel power course through you. You now feel stronger than you were before.")
+]
+
+global.topics[$ "End of Game"] = [
+	TEXT("As the Lord of the Dungeon crumbles to ash, a cacaophony of screams echo in the dungeon."),
+	TEXT("Just as quickly as the screams came, they leave and the dungeon is silent."),
+	TEXT("Behind the pile of ash that once was the Lord of the Dungeon, you see a faint blue glow start to expand wider into the familiar shape of a portal."),
+	TEXT("In the portal you are able to make out a sight that you thought you'd never see again..."),
+	TEXT("Sunlight"),
+	TEXT("You walk through the portal, earning your much deserved freedom from this place.")
 ]
