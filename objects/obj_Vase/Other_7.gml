@@ -1,7 +1,7 @@
 image_speed = 0
 image_index = 2
 
-choice = irandom(3)
+choice = irandom(4)
 switch choice{
 	case 0:
 		instance_create_layer(x, y, "Instances", obj_Apple)
@@ -17,5 +17,7 @@ switch choice{
 		
 	case 3:
 		instance_create_layer(x, y, "Instances", obj_Potion)
+		break
+	case 4:
 		break
 }
