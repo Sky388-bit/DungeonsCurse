@@ -1,5 +1,6 @@
 ds_list_add(obj_Player_Camera.depth_list, id);
 
+audio_listener_position(x, y, 0)
 //Player controller
 if instance_exists(obj_Player_UI_Manager){
 	if global.PlayerHealth >0 and not global.paused{

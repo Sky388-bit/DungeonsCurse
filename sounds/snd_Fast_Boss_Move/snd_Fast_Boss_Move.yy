@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_Fast_Boss_Move",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":0,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.1942856,
+  "exportDir":"",
+  "name":"snd_Fast_Boss_Move",
+  "parent":{
+    "name":"Field Boss",
+    "path":"folders/Sounds/Enemies/Field Boss.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":11025,
+  "soundFile":"snd_Fast_Boss_Move.mp3",
+  "volume":0.17,
+}

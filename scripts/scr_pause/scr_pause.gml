@@ -1,5 +1,6 @@
 function pause(){
 	global.paused = true
+	audio_pause_all()
 	with obj_Normal_Enemy_Parent{
 		move_spd = 0
 		image_speed = 0
@@ -12,6 +13,7 @@ function pause(){
 
 function unpause(){
 	global.paused = false
+	audio_resume_all()
 	with obj_Normal_Enemy_Parent{
 		move_spd = normal_move_speed
 		image_speed = 1

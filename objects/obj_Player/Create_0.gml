@@ -47,3 +47,8 @@ can_hit_shield = true
 normal_move_speed = move_spd
 
 playerDead = false
+
+
+//sound
+audio_falloff_set_model(audio_falloff_linear_distance_clamped)
+audio_listener_orientation(0, 0, 1, 0, -1, 0)

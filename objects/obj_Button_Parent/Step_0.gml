@@ -2,7 +2,7 @@ hovering = position_meeting(device_mouse_x_to_gui(0), device_mouse_y_to_gui(0), 
 
 if hovering and mouse_check_button_pressed(mb_left){
 	//button sound
-	//audio_play_sound()
+	audio_play_sound(snd_Button_Click, 1 , false)
 	
 	//what the button runs
 	button_script()

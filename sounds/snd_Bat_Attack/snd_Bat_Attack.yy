@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_Bat_Attack",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":0,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.252517,
+  "exportDir":"",
+  "name":"snd_Bat_Attack",
+  "parent":{
+    "name":"Bat",
+    "path":"folders/Sounds/Enemies/Normal/Bat.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":11025,
+  "soundFile":"snd_Bat_Attack.wav",
+  "volume":0.1,
+}

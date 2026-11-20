@@ -26,3 +26,7 @@ normal_move_speed = move_spd
 dead = false
 
 alarm[0] = game_get_speed(gamespeed_fps) * scan_timer
+
+walkEmitter = audio_emitter_create();
+audio_emitter_falloff(walkEmitter, 100, 400, 1);
+walkSoundId = -1;

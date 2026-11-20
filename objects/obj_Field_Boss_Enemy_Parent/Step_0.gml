@@ -1,4 +1,17 @@
 ds_list_add(obj_Player_Camera.depth_list, id);
+//walking sound
+audio_emitter_position(walkEmitter, x, y, 0)
+var _walking = (state == "wander" or state == "chasing")
+    and not is_dying and not is_hurt and not is_attacking;
+
+if walkSnd != noone{
+	if (_walking and not audio_is_playing(walkSoundId)) {
+	    walkSoundId = audio_play_sound_on(walkEmitter, walkSnd, true, 5);
+	}
+	else if (not _walking and audio_is_playing(walkSoundId)) {
+	    audio_stop_sound(walkSoundId);
+	}
+}
 if instance_exists(obj_Player){
 	if obj_Player.x < fightbox_posx and obj_Player.x > fightbox_negx and obj_Player.y < fightbox_posy and obj_Player.y > fightbox_negy{
 		player_in_arena = true
@@ -25,6 +38,10 @@ switch state{
 		
 	case "attacking":
 		if not is_attacking and not is_dying and not is_hurt{
+			audio_stop_sound(walkSnd)
+			if attackSnd != noone{
+				audio_play_sound(attackSnd,1, false)
+			}
 			image_index = 0
 			image_speed = 1
 			is_attacking = true

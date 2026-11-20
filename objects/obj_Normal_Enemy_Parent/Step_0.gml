@@ -1,5 +1,16 @@
 ds_list_add(obj_Player_Camera.depth_list, id);
+audio_emitter_position(walkEmitter, x, y, 0)
+var _walking = (state == "wander" or state == "chasing")
+    and not is_dying and not is_hurt and not is_attacking;
 
+if walkSnd != noone{
+	if (_walking and not audio_is_playing(walkSoundId)) {
+	    walkSoundId = audio_play_sound_on(walkEmitter, walkSnd, true, 5);
+	}
+	else if (not _walking and audio_is_playing(walkSoundId)) {
+	    audio_stop_sound(walkSoundId);
+	}
+}
 switch state{
 	case "wander":
 		if not is_dying and not is_hurt{
@@ -13,6 +24,11 @@ switch state{
 		
 	case "attacking":
 		if not is_attacking and not is_dying and not is_hurt{
+			audio_stop_sound(walkSnd)
+			if attackSnd != noone{
+				pitch = random_range(0.9,1.1)
+				audio_play_sound(attackSnd,1, false, 1, 0, pitch)
+			}
 			is_attacking = true
 			attack_choice = irandom(1)
 			if attack_choice == 0{
