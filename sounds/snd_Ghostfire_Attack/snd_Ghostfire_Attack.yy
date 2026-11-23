@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_Ghostfire_Attack",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":0,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.9898403,
+  "exportDir":"",
+  "name":"snd_Ghostfire_Attack",
+  "parent":{
+    "name":"GhostFire",
+    "path":"folders/Sounds/Enemies/Normal/GhostFire.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":5512,
+  "soundFile":"snd_Ghostfire_Attack.wav",
+  "volume":0.22,
+}

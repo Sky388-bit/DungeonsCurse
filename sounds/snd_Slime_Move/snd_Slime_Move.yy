@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_Slime_Move",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.5413643,
+  "exportDir":"",
+  "name":"snd_Slime_Move",
+  "parent":{
+    "name":"Slime",
+    "path":"folders/Sounds/Enemies/Normal/Slime.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":5512,
+  "soundFile":"snd_Slime_Move.wav",
+  "volume":0.38,
+}

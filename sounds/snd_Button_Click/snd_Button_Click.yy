@@ -7,7 +7,7 @@
   },
   "bitDepth":0,
   "channelFormat":0,
-  "compression":1,
+  "compression":0,
   "compressionQuality":0,
   "conversionMode":0,
   "duration":0.36571428,

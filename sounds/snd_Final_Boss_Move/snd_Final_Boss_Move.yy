@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_Final_Boss_Move",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":0,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.4199927,
+  "exportDir":"",
+  "name":"snd_Final_Boss_Move",
+  "parent":{
+    "name":"Final Boss",
+    "path":"folders/Sounds/Enemies/Final Boss.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":5512,
+  "soundFile":"snd_Final_Boss_Move.wav",
+  "volume":0.26,
+}
