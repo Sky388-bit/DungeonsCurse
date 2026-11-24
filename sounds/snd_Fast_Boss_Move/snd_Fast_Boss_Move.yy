@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_Fast_Boss_Move",
   "parent":{
-    "name":"Field Boss",
-    "path":"folders/Sounds/Enemies/Field Boss.yy",
+    "name":"Fast",
+    "path":"folders/Sounds/Enemies/Field Boss/Fast.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

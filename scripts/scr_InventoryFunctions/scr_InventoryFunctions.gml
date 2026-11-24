@@ -88,7 +88,12 @@ function InventoryConsume(rootObject, slot){
 
 	    var _def = global.itemDefs[? _slotData.itemId]
 	    if (!_def.consumable) return false
-	
+		if _def.id == "potion"{
+			audio_play_sound(snd_potion, 2,false)	
+		}
+		else{
+			audio_play_sound(snd_Player_Eat, 4, false)	
+		}
 	    _slotData.amount -= 1
 		global.PlayerHealth = clamp(global.PlayerHealth + _def.healthValue, 0, 100)
 		global.PlayerHunger = clamp(global.PlayerHunger + _def.foodValue, 0, 100)
@@ -115,6 +120,7 @@ function InventoryUsePotion(rootObject){
 			
 		    _slotData.amount -= 1
 			global.PlayerHealth = clamp(global.PlayerHealth + _def.healthValue, 0, 100)
+			audio_play_sound(snd_potion, 2,false)
 		    if (_slotData.amount <= 0) {
 		        with (rootObject) inventory[_i] = -1
 		    }

@@ -9,7 +9,10 @@
     "name":"Non-Interactable",
     "path":"folders/Objects/Decorations/Non-Interactable.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_walltorch",
+    "path":"objects/obj_walltorch/obj_walltorch.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

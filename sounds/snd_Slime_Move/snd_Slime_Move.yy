@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":5512,
   "soundFile":"snd_Slime_Move.wav",
-  "volume":0.38,
+  "volume":0.97,
 }

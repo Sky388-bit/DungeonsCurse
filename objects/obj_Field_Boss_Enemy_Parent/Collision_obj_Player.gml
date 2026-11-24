@@ -1,5 +1,6 @@
 if instance_exists(obj_Player){
 	if state == "attacking" and obj_Player.shielding and obj_Player.can_hit_shield{
+		audio_play_sound(snd_shield_hit,4,false)
 		obj_Player.shield_hit_timer = obj_Player.shield_hit_cooldown
 		if sprite_index == attack1_anim{
 			global.PlayerMana = clamp(global.PlayerMana - attack1_damage, 0, 100)

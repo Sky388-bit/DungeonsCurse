@@ -1,5 +1,6 @@
 function pause(){
 	global.paused = true
+	audio_stop_sound(snd_Player_Walk)
 	audio_pause_all()
 	with obj_Normal_Enemy_Parent{
 		move_spd = 0

@@ -39,9 +39,7 @@ switch state{
 	case "attacking":
 		if not is_attacking and not is_dying and not is_hurt{
 			audio_stop_sound(walkSnd)
-			if attackSnd != noone{
-				audio_play_sound(attackSnd,1, false)
-			}
+			
 			image_index = 0
 			image_speed = 1
 			is_attacking = true
@@ -61,14 +59,23 @@ switch state{
 				if attack_choice == 0{
 					sprite_index = attack1_anim
 					mask_index = attack1_hitbox
+					if attackSnd != noone{
+						audio_play_sound(attackSnd,1, false,1,0,1.2)
+					}
 				}
 				else if attack_choice == 1{
 					sprite_index = attack2_anim
 					mask_index = attack2_hitbox
+					if attackSnd != noone{
+						audio_play_sound(attackSnd,1, false,1,0,1)
+					}
 				}
 				else{
 					sprite_index = attack3_anim
-					mask_index = attack3_hitbox	
+					mask_index = attack3_hitbox
+					if attackSnd != noone{
+						audio_play_sound(attackSnd,1, false,1,0,0.8)
+					}
 				}
 			}
 			

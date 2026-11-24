@@ -4,6 +4,7 @@ if canInteract and canOpen{
 		spriteChanged = !spriteChanged
 	}
 	if spriteChanged{
+		audio_play_sound(snd_Door_Open,2, false)
 		sprite_index = spr_boss_door_openning
 	}
 }

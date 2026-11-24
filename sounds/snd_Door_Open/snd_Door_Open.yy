@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":2.507755,
+  "duration":2.507801,
   "exportDir":"",
   "name":"snd_Door_Open",
   "parent":{
@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":11025,
+  "sampleRate":5512,
   "soundFile":"snd_Door_Open.mp3",
-  "volume":0.25,
+  "volume":0.12,
 }

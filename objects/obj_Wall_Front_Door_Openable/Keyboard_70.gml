@@ -1,4 +1,5 @@
 if canOpen{
+	audio_play_sound(snd_Door_Open,2, false)
 	sprite_index = spr_door_open
 	mask_index = spr_door_open_mask
 }

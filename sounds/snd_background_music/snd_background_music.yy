@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":0,
   "conversionMode":0,
-  "duration":128.24998,
+  "duration":128.25,
   "exportDir":"",
   "name":"snd_background_music",
   "parent":{
@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":11025,
+  "sampleRate":5512,
   "soundFile":"snd_background_music.mp3",
-  "volume":0.01,
+  "volume":0.008,
 }

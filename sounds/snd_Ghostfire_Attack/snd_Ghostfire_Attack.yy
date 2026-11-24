@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.9898403,
+  "duration":0.98975056,
   "exportDir":"",
   "name":"snd_Ghostfire_Attack",
   "parent":{
@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":5512,
+  "sampleRate":11025,
   "soundFile":"snd_Ghostfire_Attack.wav",
-  "volume":0.22,
+  "volume":0.34,
 }

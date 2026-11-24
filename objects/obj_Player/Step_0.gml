@@ -1,6 +1,13 @@
 ds_list_add(obj_Player_Camera.depth_list, id);
 
 audio_listener_position(x, y, 0)
+
+if isWalking and not audio_is_playing(snd_Player_Walk) and not global.paused{
+	audio_play_sound(snd_Player_Walk,5, true)	
+}
+if not sprinting and audio_is_playing(snd_Player_Sprint){
+	audio_stop_sound(snd_Player_Sprint)
+}
 //Player controller
 if instance_exists(obj_Player_UI_Manager){
 	if global.PlayerHealth >0 and not global.paused{

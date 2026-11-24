@@ -16,6 +16,8 @@ function scr_Player_Controller(move_spd){
 	
 	#endregion
 	if isHit {
+		isWalking = false
+		audio_stop_sound(snd_Player_Walk)
 		isHit = false
 		if !hurt_anim {
 			hurt_anim = true
@@ -49,6 +51,7 @@ function scr_Player_Controller(move_spd){
 	
 	//Melee Attack
 	if _key_attack_melee and canHit and global.InventoryOpen == false and not isHit{
+		isWalking = false
 		//global.PlayerMana -= 10
 		x_spd = 0
 		y_spd = 0
@@ -59,7 +62,9 @@ function scr_Player_Controller(move_spd){
 		playerAttacking = true
 
 		mouse_dir = point_direction(x, y, mx, my)
-
+		audio_stop_sound(snd_Player_Walk)
+		pitch = random_range(0.8,1.2)
+		audio_play_sound(snd_Player_Attack, 4, false,1,0,pitch)
 		if mouse_dir >= 45 and mouse_dir < 135{
 			sprite_index = spr_Player_Melee_North
 			next_sprite = spr_Idle_North_Player
@@ -82,7 +87,7 @@ function scr_Player_Controller(move_spd){
 		
 	}
 	
-	//Sheild
+	//Shield
 	if _key_attack_ranged and not playerAttacking and global.InventoryOpen == false and global.PlayerMana >= 5 and not isHit{
 		x_spd = 0
 		y_spd = 0
@@ -103,6 +108,10 @@ function scr_Player_Controller(move_spd){
 	#region
 	if keyboard_check(vk_space) and (_move_x != 0 or _move_y != 0) and dash_cooldown_timer <=0 and not playerAttacking
 	and global.PlayerStamina >20 and not isHit{
+		audio_stop_sound(snd_Player_Walk)
+		
+		audio_play_sound(snd_Player_Dash, 5, false)
+		isWalking = false
 		global.PlayerStamina = clamp(global.PlayerStamina - 18, 0 , 100)
 		is_dashing = true
 		shielding = false
@@ -133,12 +142,17 @@ function scr_Player_Controller(move_spd){
 	#region
 	if(!playerAttacking and !is_dashing){
 		if(_move_x != 0 or _move_y != 0){
-			
+			isWalking = true
 			//Sprint
 			if sprinting and global.PlayerStamina > 0.1{
+				audio_stop_sound(snd_Player_Walk)
+				if not audio_is_playing(snd_Player_Sprint){
+					audio_play_sound(snd_Player_Sprint,4, true)
+				}
 				global.PlayerSprinting = true
 				move_spd *= 1.5	
-				global.PlayerStamina = max(global.PlayerStamina - 0.2, 0)	
+				global.PlayerStamina = max(global.PlayerStamina - 0.2, 0)
+				
 			}
 				
 			move_dir = point_direction(0,0,_move_x, _move_y)
@@ -168,7 +182,7 @@ function scr_Player_Controller(move_spd){
 		else{
 			x_spd = 0
 			y_spd = 0
-		
+			audio_stop_sound(snd_Player_Walk)
 			sprite_index = next_sprite
 		}
 	}
