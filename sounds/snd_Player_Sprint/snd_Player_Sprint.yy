@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":11025,
   "soundFile":"snd_Player_Sprint.mp3",
-  "volume":0.36,
+  "volume":0.44,
 }

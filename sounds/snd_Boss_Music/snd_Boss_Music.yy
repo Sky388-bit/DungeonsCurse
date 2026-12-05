@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":5512,
   "soundFile":"snd_Boss_Music.mp3",
-  "volume":0.03,
+  "volume":0.06,
 }

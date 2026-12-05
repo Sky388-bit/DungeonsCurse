@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":11025,
   "soundFile":"snd_Button_Click.mp3",
-  "volume":0.04,
+  "volume":0.81,
 }

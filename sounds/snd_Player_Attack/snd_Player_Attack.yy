@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":11025,
   "soundFile":"snd_Player_Attack.mp3",
-  "volume":0.2,
+  "volume":0.26,
 }
